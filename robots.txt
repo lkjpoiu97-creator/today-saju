@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lkjpoiu97-creator.github.io/today-saju/sitemap.xml
