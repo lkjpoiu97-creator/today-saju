@@ -8,6 +8,10 @@
 <meta property="og:title" content="2027 정미년, 내 사주 30초 무료로 보기">
 <meta property="og:description" content="여덟 글자와 오행, 2027년 핵심 키워드까지 무료. 고민을 고르면 그 자리부터 풀어 드립니다.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://lkjpoiu97-creator.github.io/today-saju/">
+<meta property="og:image" content="https://lkjpoiu97-creator.github.io/today-saju/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%236b2d3e'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff9f0' font-family='sans-serif'%3E%EC%82%AC%3C/text%3E%3C/svg%3E">
 <style>
   :root{
     --ink:#2c2523; --ink2:#514641; --ink3:#8a7b70; --line:#e6dccf; --bg:#faf7f2; --card:#fffdf9;
@@ -67,12 +71,16 @@
   /* 상대방 정보 */
   .partner{border-top:1px dashed var(--line);margin-top:6px;padding-top:14px;display:none}
   .partner.on{display:block}
-  .partner-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-  .partner-h b{font-size:13.5px;color:var(--ink)}
-  .sw{position:relative;width:44px;height:24px;border-radius:99px;background:#ddd3c4;border:0;cursor:pointer;flex:none}
-  .sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.15s}
+  .partner-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+  .partner-h b{font-size:14px;color:var(--ink)}
+  .partner-h b small{font-weight:600;color:var(--ink3);font-size:12px;margin-left:3px}
+  .sw-wrap{display:inline-flex;align-items:center;gap:7px;flex:none;cursor:pointer}
+  .sw-txt{font-size:12.5px;font-weight:700;color:var(--ink3)}
+  .sw-txt.on{color:var(--mint)}
+  .sw{position:relative;width:50px;height:28px;border-radius:99px;background:#ddd3c4;border:0;cursor:pointer;flex:none;padding:0}
+  .sw::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:.15s}
   .sw.on{background:var(--mint)}
-  .sw.on::after{left:23px}
+  .sw.on::after{left:25px}
 
   /* 결과 */
   #result{display:none}
@@ -145,6 +153,7 @@
   .partner-ask{background:#edf2ec;border:1px solid #cfdecf;border-radius:12px;padding:13px;margin-top:12px}
   .partner-ask b{color:#4f6a53;font-size:13.5px}
   .partner-ask p{margin:6px 0 0;font-size:13px}
+  .ask-btn{display:inline-block;margin-top:10px;border:1.5px solid var(--mint);background:var(--card);color:#3f5a43;border-radius:11px;padding:11px 14px;font-size:13.5px;font-weight:800;font-family:inherit;cursor:pointer}
 
   /* 12띠 표 */
   details.zt{margin-top:12px}
@@ -198,14 +207,14 @@
 
   <!-- 2단계: 정보 입력 -->
   <section class="card" id="form-card">
-    <p class="step">2단계 · 생년월일시</p>
+    <p class="step" id="formStep">2단계 · 내 생년월일시</p>
     <div class="row">
       <div>
-        <label for="name">이름 (선택)</label>
+        <label for="name">내 이름 (선택)</label>
         <input type="text" id="name" placeholder="결과지에 표시" maxlength="12" autocomplete="off">
       </div>
       <div>
-        <label for="gender">성별</label>
+        <label for="gender">내 성별</label>
         <select id="gender">
           <option value="0">여성</option>
           <option value="1">남성</option>
@@ -213,21 +222,21 @@
       </div>
     </div>
 
-    <label>양력 / 음력</label>
+    <label>내 양력 / 음력</label>
     <div class="chips">
       <button type="button" class="chip on" data-cal="s">양력</button>
       <button type="button" class="chip" data-cal="l">음력</button>
       <button type="button" class="chip" id="leap-chip" data-leap="1" style="display:none">윤달</button>
     </div>
 
-    <label>생년월일</label>
+    <label>내 생년월일</label>
     <div class="row">
-      <div><input type="number" id="y" inputmode="numeric" placeholder="1978" min="1940" max="2025"></div>
-      <div><input type="number" id="m" inputmode="numeric" placeholder="11" min="1" max="12"></div>
-      <div><input type="number" id="d" inputmode="numeric" placeholder="5" min="1" max="31"></div>
+      <div><input type="number" id="y" inputmode="numeric" placeholder="1978" min="1940" max="2025" aria-label="내 생년"></div>
+      <div><input type="number" id="m" inputmode="numeric" placeholder="11" min="1" max="12" aria-label="내 생월"></div>
+      <div><input type="number" id="d" inputmode="numeric" placeholder="5" min="1" max="31" aria-label="내 생일"></div>
     </div>
 
-    <label>태어난 시간</label>
+    <label for="h">내 태어난 시간</label>
     <select id="h">
       <option value="-1" selected>시간 모름</option>
       <option value="0">자시 23:30~01:29</option>
@@ -247,8 +256,11 @@
     <!-- 궁합: 상대방 정보 -->
     <div class="partner" id="partner">
       <div class="partner-h">
-        <b>상대방 생년월일시 (궁합)</b>
-        <button type="button" class="sw" id="partnerSwitch" aria-label="상대방 정보 입력"></button>
+        <b>상대방 생년월일시 <small>(궁합)</small></b>
+        <div class="sw-wrap">
+          <span class="sw-txt on" id="partnerSwTxt">함께 보기</span>
+          <button type="button" class="sw on" id="partnerSwitch" role="switch" aria-checked="true" aria-label="상대방 정보 함께 보기"></button>
+        </div>
       </div>
       <div id="partnerFields" style="display:none">
         <div class="row">
@@ -257,14 +269,14 @@
             <input type="text" id="pname" placeholder="애칭 가능" maxlength="12" autocomplete="off">
           </div>
           <div>
-            <label for="pgender">관계</label>
+            <label for="pgender">상대방 성별</label>
             <select id="pgender">
               <option value="1">남성</option>
               <option value="0">여성</option>
             </select>
           </div>
         </div>
-        <label>양력 / 음력</label>
+        <label>상대방 양력 / 음력</label>
         <div class="chips">
           <button type="button" class="chip on" data-pcal="s">양력</button>
           <button type="button" class="chip" data-pcal="l">음력</button>
@@ -272,11 +284,11 @@
         </div>
         <label>상대방 생년월일</label>
         <div class="row">
-          <div><input type="number" id="py" inputmode="numeric" placeholder="1980" min="1940" max="2025"></div>
-          <div><input type="number" id="pm" inputmode="numeric" placeholder="4" min="1" max="12"></div>
-          <div><input type="number" id="pd" inputmode="numeric" placeholder="12" min="1" max="31"></div>
+          <div><input type="number" id="py" inputmode="numeric" placeholder="1980" min="1940" max="2025" aria-label="상대방 생년"></div>
+          <div><input type="number" id="pm" inputmode="numeric" placeholder="4" min="1" max="12" aria-label="상대방 생월"></div>
+          <div><input type="number" id="pd" inputmode="numeric" placeholder="12" min="1" max="31" aria-label="상대방 생일"></div>
         </div>
-        <label>상대방 태어난 시간</label>
+        <label for="ph">상대방 태어난 시간</label>
         <select id="ph">
           <option value="-1" selected>시간 모름</option>
           <option value="0">자시 23:30~01:29</option>
@@ -292,11 +304,11 @@
           <option value="19">술시 19:30~21:29</option>
           <option value="21">해시 21:30~23:29</option>
         </select>
-        <p class="hint" style="text-align:left">모르면 비워 두세요. 두 사람의 일간·일지로만 봅니다.</p>
+        <p class="hint" style="text-align:left">상대방 태어난 시간을 모르면 ‘시간 모름’ 그대로 두세요. 생년월일만으로도 띠·일주·오행 궁합을 봅니다.</p>
       </div>
     </div>
 
-    <button class="btn btn-main" id="go" style="margin-top:18px">무료로 내 사주 보기</button>
+    <button class="btn btn-main" id="go" style="margin-top:18px">무료로 신년운세 보기</button>
     <div class="err" id="err"></div>
     <p class="hint">입력한 정보는 이 기기 안에서만 계산되고, 서버로 보내거나 저장하지 않습니다.</p>
   </section>
@@ -364,7 +376,48 @@
 (function(){
   if (typeof SAJU === 'undefined') { return; }
   var S = SAJU;
-  var state = { cal: 's', leap: false, concern: 'newyear', partnerOn: false, pcal: 's', pleap: false };
+  var state = { cal: 's', leap: false, concern: 'newyear', partnerOn: false, pcal: 's', pleap: false, last: null };
+  var ALIAS = {
+    love: 'love', gunghap: 'love', '궁합': 'love', '연애': 'love', '연애궁합': 'love',
+    newyear: 'newyear', '신년운세': 'newyear', '총운': 'newyear',
+    child: 'child', '자녀운': 'child', jawonun: 'child',
+    career: 'career', '이직': 'career', '이직운': 'career', jikjang: 'career',
+    wealth: 'wealth', '재물운': 'wealth', jaemul: 'wealth'
+  };
+  function urlConcern(){
+    try {
+      var c = '';
+      if (typeof URLSearchParams !== 'undefined' && typeof location !== 'undefined' && location.search) {
+        var q = new URLSearchParams(location.search);
+        c = String(q.get('concern') || q.get('c') || '').trim().toLowerCase();
+      }
+      if (c) { if (S.CONCERNS[c]) return c; if (ALIAS[c]) return ALIAS[c]; }
+      if (typeof location !== 'undefined' && location.hash) {
+        var h = '';
+        try { h = decodeURIComponent(location.hash.replace(/^#/, '')).trim().toLowerCase(); } catch (e) { h = location.hash.replace(/^#/, '').toLowerCase(); }
+        if (h && S.CONCERNS[h]) return h;
+        if (h && ALIAS[h]) return ALIAS[h];
+      }
+    } catch (e) {}
+    return null;
+  }
+  function syncUrl(k){
+    if (typeof history === 'undefined' || !history.replaceState || typeof URL === 'undefined' || typeof location === 'undefined') return;
+    try {
+      var u = new URL(location.href);
+      u.searchParams.set('concern', k);
+      history.replaceState(null, '', u.pathname + u.search + u.hash);
+    } catch (e) {}
+  }
+  function setPartner(on){
+    state.partnerOn = !!on;
+    var sw = document.getElementById('partnerSwitch');
+    if (sw) { sw.classList.toggle('on', state.partnerOn); sw.setAttribute('aria-checked', state.partnerOn ? 'true' : 'false'); }
+    var f = document.getElementById('partnerFields');
+    if (f) f.style.display = state.partnerOn ? 'block' : 'none';
+    var t = document.getElementById('partnerSwTxt');
+    if (t) { t.textContent = state.partnerOn ? '함께 보기' : '내 성향만'; t.classList.toggle('on', state.partnerOn); }
+  }
 
   /* 1) 고민 카드 */
   var cWrap = document.getElementById('concerns');
@@ -379,25 +432,33 @@
       + '</button>';
   }).join('');
 
-  function setConcern(k){
+  function setConcern(k, opts){
+    opts = opts || {};
+    if (!S.CONCERNS[k]) k = 'newyear';
     state.concern = k;
     Array.prototype.forEach.call(cWrap.querySelectorAll('[data-concern]'), function(b){
       b.classList.toggle('on', b.getAttribute('data-concern') === k);
     });
     var c = S.CONCERNS[k];
     document.getElementById('concernHint').innerHTML = '<b>' + c.label + '</b> — ' + c.hook + '. 정확한 월별 타이밍과 피해야 할 달은 상세 풀이에서 나옵니다.';
-    document.getElementById('go').textContent = k === 'love' ? '무료로 궁합 보기' : '무료로 ' + c.short + ' 보기';
+    document.getElementById('go').textContent = k === 'love' ? '두 사람 궁합 무료로 보기' : '무료로 ' + c.short + ' 보기';
     document.getElementById('partner').classList.toggle('on', !!c.needsPartner);
-    if (!c.needsPartner) { state.partnerOn = false; document.getElementById('partnerSwitch').classList.remove('on'); document.getElementById('partnerFields').style.display = 'none'; }
+    setPartner(!!c.needsPartner);
     document.getElementById('subline').textContent = k === 'love'
       ? '두 사람의 생년월일시를 넣으면 궁합 온도까지 무료로 보여 드립니다.'
       : '궁금한 것 하나를 고르면, 그 자리부터 풀어 드립니다.';
+    var fs = document.getElementById('formStep');
+    if (fs) fs.textContent = k === 'love' ? '2단계 · 내 생년월일시 (궁합)' : '2단계 · 내 생년월일시';
+    if (!opts.noSync) syncUrl(k);
+    if (!opts.silent && state.last && document.getElementById('result').classList.contains('on')) {
+      if (recalcLast()) document.getElementById('result').scrollIntoView({behavior:'smooth', block:'start'});
+    }
   }
   cWrap.addEventListener('click', function(e){
     var b = e.target.closest('[data-concern]');
     if (b) setConcern(b.getAttribute('data-concern'));
   });
-  setConcern('newyear');
+  setConcern(urlConcern() || 'newyear', { silent: true });
 
   /* 2) 양력/음력 */
   function bindCal(attr, target){
@@ -416,39 +477,81 @@
 
   /* 3) 상대방 정보 토글 */
   document.getElementById('partnerSwitch').addEventListener('click', function(){
-    state.partnerOn = !state.partnerOn;
-    this.classList.toggle('on', state.partnerOn);
-    document.getElementById('partnerFields').style.display = state.partnerOn ? 'block' : 'none';
+    setPartner(!state.partnerOn);
+    if (state.last && document.getElementById('result').classList.contains('on')) recalcLast();
   });
 
   function fail(msg){ document.getElementById('err').textContent = msg; }
   function num(id){ return parseInt(document.getElementById(id).value, 10); }
+  function sval(id){ return (document.getElementById(id).value || '').trim(); }
 
-  document.getElementById('go').addEventListener('click', function(){
+  function collect(){
+    return {
+      cal: state.cal, leap: state.leap, y: num('y'), m: num('m'), d: num('d'), hour: num('h'), gender: num('gender'), name: sval('name'),
+      pcal: state.pcal, pleap: state.pleap, py: num('py'), pm: num('pm'), pd: num('pd'), ph: num('ph'), pgender: num('pgender'), pname: sval('pname')
+    };
+  }
+  function calcPartner(inp){
+    if (!inp.py || !inp.pm || !inp.pd) return { error: '상대방 생년월일을 모두 넣어 주세요. (상대 없이 내 연애 성향만 보려면 상대방 ‘함께 보기’ 스위치를 끄세요.)' };
+    if (inp.py < 1940 || inp.py > 2025) return { error: '상대방 생년도는 1940년~2025년 사이로 넣어 주세요.' };
+    try {
+      return { data: S.sajuCalc({cal: inp.pcal, leap: inp.pleap, y: inp.py, m: inp.pm, d: inp.pd, hour: inp.ph, gender: inp.pgender, name: inp.pname}) };
+    } catch (e) { return { error: '상대방 날짜를 확인해 주세요. 음력이라면 달력에 있는 날짜인지 봐 주세요.' }; }
+  }
+
+  function run(){
     fail('');
-    var y = num('y'), m = num('m'), d = num('d'), hour = num('h'), gender = num('gender');
-    var name = (document.getElementById('name').value || '').trim();
-    if (!y || !m || !d) { fail('생년월일을 모두 넣어 주세요.'); return; }
-    if (y < 1940 || y > 2025) { fail('1940년~2025년 사이로 넣어 주세요.'); return; }
-
+    var inp = collect();
+    if (!inp.y || !inp.m || !inp.d) { fail('내 생년월일을 모두 넣어 주세요.'); return; }
+    if (inp.y < 1940 || inp.y > 2025) { fail('생년도는 1940년~2025년 사이로 넣어 주세요.'); return; }
     var r;
-    try { r = S.sajuCalc({cal: state.cal, leap: state.leap, y: y, m: m, d: d, hour: hour, gender: gender, name: name}); }
-    catch(e){ fail('날짜를 확인해 주세요. 음력이라면 달력에 있는 날짜인지 봐 주세요.'); return; }
+    try { r = S.sajuCalc({cal: inp.cal, leap: inp.leap, y: inp.y, m: inp.m, d: inp.d, hour: inp.hour, gender: inp.gender, name: inp.name}); }
+    catch(e){ fail('내 생년월일을 확인해 주세요. 음력이라면 달력에 있는 날짜인지 봐 주세요.'); return; }
 
     var partner = null;
     if (state.concern === 'love' && state.partnerOn) {
-      var py = num('py'), pm = num('pm'), pd = num('pd'), ph = num('ph');
-      if (!py || !pm || !pd) { fail('상대방 생년월일을 넣거나, 상대방 입력을 꺼 주세요.'); return; }
-      try {
-        partner = S.sajuCalc({cal: state.pcal, leap: state.pleap, y: py, m: pm, d: pd, hour: ph,
-          gender: num('pgender'), name: (document.getElementById('pname').value || '').trim()});
-      } catch(e){ fail('상대방 날짜를 확인해 주세요.'); return; }
+      var pr = calcPartner(inp);
+      if (pr.error) { fail(pr.error); return; }
+      partner = pr.data;
     }
+    state.last = inp;
+    render(r, inp.name, inp.hour, partner);
+    var res = document.getElementById('result');
+    res.classList.add('on');
+    res.scrollIntoView({behavior:'smooth', block:'start'});
+  }
 
-    render(r, name, hour, partner);
-    document.getElementById('result').classList.add('on');
-    document.getElementById('result').scrollIntoView({behavior:'smooth', block:'start'});
-  });
+  function recalcLast(){
+    var inp = state.last;
+    if (!inp) return false;
+    var r;
+    try { r = S.sajuCalc({cal: inp.cal, leap: inp.leap, y: inp.y, m: inp.m, d: inp.d, hour: inp.hour, gender: inp.gender, name: inp.name}); }
+    catch (e) { return false; }
+    var partner = null;
+    if (state.concern === 'love' && state.partnerOn) {
+      var pr = calcPartner(inp);
+      if (!pr.error) partner = pr.data;
+    }
+    fail('');
+    render(r, inp.name, inp.hour, partner);
+    return true;
+  }
+
+  document.getElementById('go').addEventListener('click', run);
+
+  /* 결과 안 ‘상대방 생년월일시 넣기’ 버튼 */
+  var cRes = document.getElementById('concernResult');
+  if (cRes && cRes.addEventListener) {
+    cRes.addEventListener('click', function(e){
+      var b = e.target && e.target.closest ? e.target.closest('[data-act="partner"]') : null;
+      if (!b) return;
+      setPartner(true);
+      var p = document.getElementById('partner');
+      if (p && p.scrollIntoView) p.scrollIntoView({behavior:'smooth', block:'center'});
+      var py = document.getElementById('py');
+      if (py && py.focus) { try { py.focus({preventScroll:true}); } catch(err) { py.focus(); } }
+    });
+  }
 
   function render(r, name, hour, partner){
     var c = S.CONCERNS[state.concern];
@@ -484,7 +587,8 @@
 
   document.getElementById('share').addEventListener('click', function(){
     var c = S.CONCERNS[state.concern];
-    var data = {title: '2027 정미년, 내 사주 무료로 보기', text: c.short + ' — 생년월일시만 넣으면 30초', url: location.href};
+    var txt = state.concern === 'love' ? '두 사람 궁합 — 생년월일시만 넣으면 30초 무료' : c.short + ' — 생년월일시만 넣으면 30초';
+    var data = {title: '2027 정미년, 내 사주 무료로 보기', text: txt, url: location.href};
     if (navigator.share) { navigator.share(data).catch(function(){}); }
     else if (navigator.clipboard) { navigator.clipboard.writeText(location.href); this.textContent = '링크를 복사했어요'; }
   });

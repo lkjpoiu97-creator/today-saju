@@ -263,7 +263,7 @@
       anchor: '2027 신년운세'
     },
     love: {
-      key: 'love', no: '②', icon: '💞', label: '연애·결혼·궁합', short: '궁합',
+      key: 'love', no: '②', icon: '💞', label: '궁합·연애·결혼', short: '궁합',
       card: '상대와의 궁합, 결혼·재회 시기',
       previewTitle: '두 사람의 궁합 · 연애운',
       hook: '이 사람과 나, 어디까지 갈 수 있을까',
@@ -721,15 +721,18 @@
       ? '2027년은 내 띠에 <b>' + r.rel2027Label + '</b>이 걸립니다. ' + (r.rels2027.map(function (x) { return SAJU_TEXT.rel[x.type]; }).join(' '))
       : '2027년은 띠로 보는 큰 합·충이 없어, 관계의 성사 여부가 내 사주의 관성·식상과 상대의 글자에 달려 있습니다.';
     var partnerBlock = '';
+    var myName = esc(r.name || '나');
     if (partner) {
       var c = compat(r, partner);
+      var hisName = esc(partner.name || '상대');
       var rows = c.items.map(function (it) {
         return '<div class="crow"><span>' + it.name + '</span><b>' + it.value + '</b></div>';
       }).join('');
       partnerBlock =
-        '<div class="compat">'
-        + '<div class="compat-head"><div><span class="who">' + esc(partner.name || '상대') + '</span>'
-        + '<small>' + partner.solarYmd + ' · ' + partner.dayGanInfo.name + '</small></div>'
+        '<div class="sec-title" style="margin-top:18px">두 사람의 궁합 · ' + myName + ' × ' + hisName + '</div>'
+        + '<div class="compat">'
+        + '<div class="compat-head"><div><span class="who">' + myName + ' × ' + hisName + '</span>'
+        + '<small>나 ' + r.solarYmd + ' ' + r.dayGanInfo.name + ' ↔ 상대 ' + partner.solarYmd + ' ' + partner.dayGanInfo.name + '</small></div>'
         + '<div class="gauge"><b>' + c.score + '</b><span>°C</span><i>' + c.label + '</i></div></div>'
         + '<div class="cmeter"><span style="width:' + c.score + '%"></span></div>'
         + '<div class="ctable">' + rows + '</div>'
@@ -739,7 +742,8 @@
       partnerBlock =
         '<div class="partner-ask">'
         + '<b>상대방 생년월일시를 넣으면 궁합 온도가 바로 나옵니다</b>'
-        + '<p>위 입력칸에서 <b>연애·결혼·궁합</b>을 고르고 상대방 정보를 넣어 보세요. 두 사람의 일간·일지·오행을 대조해 지금 관계의 온도와 부딪히는 지점을 보여 드립니다.</p>'
+        + '<p>2단계의 <b>상대방 생년월일시</b> 칸에 생년월일을 넣고(시간은 몰라도 됩니다) 다시 보면, 두 사람의 일간·일지·오행·십신을 대조한 궁합 온도와 부딪히는 지점을 보여 드립니다.</p>'
+        + '<button type="button" class="ask-btn" data-act="partner">상대방 생년월일시 넣으러 가기 ↑</button>'
         + '</div>';
     }
     return {
