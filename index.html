@@ -31,7 +31,7 @@
   h1{font-size:25px;line-height:1.36;margin:10px 0 8px;letter-spacing:-.03em}
   .sub{font-size:14.5px;color:var(--ink2);margin:0}
   .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 2px 12px rgba(107,45,62,.05)}
-  .step{font-size:11.5px;letter-spacing:.16em;color:var(--gold-ink);font-weight:800;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+  .step{font-size:12px;letter-spacing:.16em;color:var(--gold-ink);font-weight:800;margin:0 0 10px;display:flex;align-items:center;gap:8px}
   .step::before{content:"";width:16px;height:1px;background:var(--gold2);display:inline-block}
 
   /* 고민 선택 */
@@ -41,8 +41,8 @@
     padding:13px 12px 12px;font-family:inherit;cursor:pointer;transition:.15s;min-height:96px
   }
   .concern .ico{font-size:19px;line-height:1}
-  .concern .lb{display:block;font-size:14px;font-weight:800;margin:7px 0 2px;letter-spacing:-.02em;color:var(--ink)}
-  .concern .cd{display:block;font-size:11.5px;color:var(--ink3);line-height:1.45}
+  .concern .lb{display:block;font-size:14.5px;font-weight:800;margin:7px 0 2px;letter-spacing:-.02em;color:var(--ink)}
+  .concern .cd{display:block;font-size:12.5px;color:var(--ink3);line-height:1.45}
   .concern.on{border-color:var(--plum);background:linear-gradient(135deg,#fbf3f4,#f5e3e7);box-shadow:0 6px 18px rgba(107,45,62,.14)}
   .concern.on .lb{color:var(--plum)}
   .concern.on .cd{color:#7a5a63}
@@ -65,8 +65,8 @@
     font-family:inherit;cursor:pointer;letter-spacing:-.01em;text-align:center;text-decoration:none}
   .btn-main{background:linear-gradient(135deg,#7a3448,#5e2636);color:#fff9f0}
   .btn-gold{background:linear-gradient(135deg,#c69c6d,#9a6f2e);color:#fffdf7}
-  .hint{font-size:12.5px;color:var(--ink3);margin:10px 0 0;text-align:center;line-height:1.6}
-  .err{color:var(--warn);font-size:13px;margin-top:8px;min-height:18px}
+  .hint{font-size:13px;color:var(--ink3);margin:10px 0 0;text-align:center;line-height:1.6}
+  .err{color:var(--warn);font-size:13.5px;margin-top:8px;min-height:18px}
 
   /* 상대방 정보 */
   .partner{border-top:1px dashed var(--line);margin-top:6px;padding-top:14px;display:none}
@@ -74,7 +74,7 @@
   .partner-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
   .partner-h b{font-size:14px;color:var(--ink)}
   .partner-h b small{font-weight:600;color:var(--ink3);font-size:12px;margin-left:3px}
-  .sw-wrap{display:inline-flex;align-items:center;gap:7px;flex:none;cursor:pointer}
+  .sw-wrap{display:inline-flex;align-items:center;gap:7px;flex:none;cursor:pointer;padding:8px 0 8px 8px;margin:-8px 0 -8px -8px}
   .sw-txt{font-size:12.5px;font-weight:700;color:var(--ink3)}
   .sw-txt.on{color:var(--mint)}
   .sw{position:relative;width:50px;height:28px;border-radius:99px;background:#ddd3c4;border:0;cursor:pointer;flex:none;padding:0}
@@ -89,10 +89,10 @@
   .ptable{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center}
   .pcol{background:#fbf7ef;border:1px solid #eee6d7;border-radius:13px;padding:10px 3px 9px}
   .pcol.unk{opacity:.5}
-  .phead{font-size:11px;color:var(--ink3);margin-bottom:5px}
+  .phead{font-size:11.5px;color:var(--ink3);margin-bottom:5px}
   .pgz{font-size:25px;font-weight:800;line-height:1.2;letter-spacing:.02em}
   .pgz small{font-size:11px;font-weight:600;margin-left:2px;opacity:.7}
-  .psub{font-size:11px;color:var(--ink2);margin-top:3px}
+  .psub{font-size:11.5px;color:var(--ink2);margin-top:3px}
   .psub.dim{color:var(--ink3)}
   .me{background:var(--gold-soft);border-radius:14px;padding:14px 15px;margin:14px 0 0}
   .me b{color:var(--gold-ink)}
@@ -112,11 +112,11 @@
   .k2027 .two b{font-size:12.5px;color:var(--gold-ink)}
   .k2027 b{color:var(--plum)}
   .relbox{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:9px}
-  .badge{font-size:11.5px;font-weight:800;border-radius:999px;padding:4px 10px}
+  .badge{font-size:12px;font-weight:800;border-radius:999px;padding:4px 10px}
   .badge.good{background:#eaf1ea;color:#4f6a53;border:1px solid #bfd0c2}
   .badge.caution{background:#f9ece6;color:#a6553e;border:1px solid #e3c7bc}
   .badge.neutral{background:#f3efe8;color:#6e6259;border:1px solid #ded4c6}
-  .relnote{font-size:11.5px;color:var(--ink3)}
+  .relnote{font-size:12px;color:var(--ink3)}
   .hookline{margin-top:13px;background:var(--gold-soft);border-left:3px solid var(--gold2);border-radius:0 10px 10px 0;
     padding:11px 13px;font-size:13px;color:#5a4636;line-height:1.6}
   .k2027 .hookline{background:rgba(255,253,249,.85);border-left-color:var(--gold2);color:#5a4636}
@@ -143,12 +143,12 @@
   .gauge{text-align:right;line-height:1.15}
   .gauge b{font-size:27px;color:var(--plum);font-weight:900;letter-spacing:-.03em}
   .gauge span{font-size:12px;color:var(--plum)}
-  .gauge i{display:block;font-style:normal;font-size:11.5px;color:var(--ink2);margin-top:2px;max-width:150px}
+  .gauge i{display:block;font-style:normal;font-size:12px;color:var(--ink2);margin-top:2px;max-width:150px}
   .cmeter{height:9px;border-radius:5px;background:#efe6d6;margin:10px 0 12px;overflow:hidden}
   .cmeter span{display:block;height:100%;background:linear-gradient(90deg,#d9b97e,#b8860b);border-radius:5px}
-  .ctable .crow{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed #efeadd;font-size:12.5px}
+  .ctable .crow{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed #efeadd;font-size:13px}
   .ctable .crow:last-child{border-bottom:0}
-  .ctable .crow span{color:var(--ink3);flex:none;width:96px}
+  .ctable .crow span{color:var(--ink3);flex:none;width:112px;font-size:12px}
   .ctable .crow b{font-weight:700;color:var(--ink2);text-align:right;font-size:12.5px}
   .partner-ask{background:#edf2ec;border:1px solid #cfdecf;border-radius:12px;padding:13px;margin-top:12px}
   .partner-ask b{color:#4f6a53;font-size:13.5px}
@@ -159,14 +159,14 @@
   details.zt{margin-top:12px}
   details.zt summary{cursor:pointer;font-size:13px;color:var(--ink2);font-weight:700;padding:8px 0}
   .ztable{margin-top:8px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
-  .zrow{display:grid;grid-template-columns:96px 1fr 44px;align-items:center;gap:8px;padding:8px 12px;font-size:12.5px;border-bottom:1px solid #f1ede2}
+  .zrow{display:grid;grid-template-columns:96px 1fr 44px;align-items:center;gap:8px;padding:8px 12px;font-size:13px;border-bottom:1px solid #f1ede2}
   .zrow:last-child{border-bottom:0}
   .zrow b{font-weight:700;color:var(--ink2)}
-  .zrow .zrel{font-size:12px}
+  .zrow .zrel{font-size:12.5px}
   .zrel.good{color:var(--good);font-weight:700}
   .zrel.caution{color:var(--warn);font-weight:700}
   .zrel.neutral{color:var(--ink3)}
-  .zrow em{font-style:normal;font-size:10.5px;color:var(--gold);font-weight:800;text-align:right}
+  .zrow em{font-style:normal;font-size:11px;color:var(--gold);font-weight:800;text-align:right}
   .zrow.me{background:var(--gold-soft)}
 
   .lock{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:19px;margin:14px 0}
@@ -177,11 +177,18 @@
   .lock li{margin:4px 0}
   .price{display:flex;justify-content:space-between;align-items:center;background:#fbf7ef;border:1px solid #efe6d8;border-radius:11px;padding:10px 12px;margin-bottom:12px;font-size:13px;color:var(--ink2)}
   .price b{font-size:16px;color:var(--ink)}
-  footer{font-size:11.5px;color:var(--ink3);line-height:1.75;margin-top:26px}
+  footer{font-size:12px;color:var(--ink3);line-height:1.75;margin-top:26px}
   .share{background:none;border:1px solid var(--line);border-radius:11px;padding:11px;width:100%;font-family:inherit;font-size:14px;color:var(--ink2);cursor:pointer;margin-top:10px}
   @media(min-width:520px){
-    .concern .lb{font-size:14.5px}
+    .concern .lb{font-size:15px}
     .k2027 .two,.card-inner .two{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:430px){
+    .compat-head{flex-wrap:wrap}
+    .compat-head>div:first-child{flex:1 1 100%;min-width:0}
+    .gauge{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;text-align:left;margin-top:2px}
+    .gauge i{max-width:none;margin-top:0;font-size:12.5px}
+    .compat-head .who{font-size:16px}
   }
   /* 사주 칼럼 내부링크 */
   .col-links{list-style:none;margin:0;padding:0}
@@ -417,6 +424,10 @@
     if (f) f.style.display = state.partnerOn ? 'block' : 'none';
     var t = document.getElementById('partnerSwTxt');
     if (t) { t.textContent = state.partnerOn ? '함께 보기' : '내 성향만'; t.classList.toggle('on', state.partnerOn); }
+    if (state.concern === 'love') {
+      var go = document.getElementById('go');
+      if (go) go.textContent = state.partnerOn ? '두 사람 궁합 무료로 보기' : '내 연애 성향 무료로 보기';
+    }
   }
 
   /* 1) 고민 카드 */
