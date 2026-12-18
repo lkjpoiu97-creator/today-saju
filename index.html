@@ -375,9 +375,9 @@
   </div>
 </div>
 
-<script src="lunar.js?v=20261219b"></script>
-<script src="saju_core.js?v=20261219b"></script>
-<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20261219b"><\/scr'+'ipt>'); }</script>
+<script src="lunar.js?v=20261219c"></script>
+<script src="saju_core.js?v=20261219c"></script>
+<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20261219c"><\/scr'+'ipt>'); }</script>
 <script>
 /* ---------- 화면 ---------- */
 (function(){
@@ -557,6 +557,7 @@
       var b = e.target && e.target.closest ? e.target.closest('[data-act="partner"]') : null;
       if (!b) return;
       setPartner(true);
+      if (state.last && document.getElementById('result').classList.contains('on')) recalcLast();
       var p = document.getElementById('partner');
       if (p && p.scrollIntoView) p.scrollIntoView({behavior:'smooth', block:'center'});
       var py = document.getElementById('py');
