@@ -178,6 +178,25 @@
   .lock li{margin:4px 0}
   .price{display:flex;justify-content:space-between;align-items:center;background:#fbf7ef;border:1px solid #efe6d8;border-radius:11px;padding:10px 12px;margin-bottom:12px;font-size:13px;color:var(--ink2)}
   .price b{font-size:16px;color:var(--ink)}
+  .anchor{font-size:13px;color:var(--plum);font-weight:800;text-align:center;margin:-2px 0 12px;background:var(--plum-soft);border:1px solid #e8d2d7;border-radius:10px;padding:9px 10px;line-height:1.5}
+
+  /* 무료 풀이 안 인라인 CTA */
+  .cta-inline{margin-top:14px}
+  .cta-inline .btn{font-size:15.5px;padding:15px 12px;line-height:1.42;text-wrap:balance;word-break:keep-all}
+  .cta-inline .nw{white-space:nowrap}
+  .cta-inline-note{font-size:12px;color:var(--gold-ink);text-align:center;margin:8px 0 0;line-height:1.55}
+
+  /* 리포트 캘린더 미리보기 */
+  .calcap{font-size:12px;color:var(--gold-ink);font-weight:800;margin:0 0 8px;letter-spacing:.02em}
+  .calprev{position:relative;margin:0 0 6px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fffdf9}
+  .calprev>img{display:block;width:100%;height:auto}
+  .calprev .cal-blur{position:absolute;inset:0;width:100%;height:100%;clip-path:inset(16.2% 0 0 0);filter:blur(2px) contrast(1.1)}
+  .calprev .cal-veil{position:absolute;left:0;right:0;top:16.2%;bottom:0;display:flex;align-items:center;justify-content:center;padding:12px 14px;
+    background:linear-gradient(180deg,rgba(255,253,249,.12),rgba(255,253,249,.40) 42%,rgba(255,253,249,.58))}
+  .calprev .cal-jan{position:absolute;left:.6%;right:.6%;top:8.2%;height:8%;border:1.6px solid rgba(184,134,11,.5);border-radius:7px;box-shadow:0 0 0 2px rgba(255,255,255,.55);pointer-events:none}
+  .calprev .cal-lock{font-size:12.5px;font-weight:800;color:var(--plum);text-align:center;line-height:1.6;
+    background:rgba(255,253,249,.95);border:1px solid #e6d2d7;border-radius:11px;padding:10px 12px;box-shadow:0 3px 12px rgba(107,45,62,.10)}
+  .calnote{font-size:11.5px;color:var(--ink3);margin:8px 0 16px;line-height:1.55}
   footer{font-size:12px;color:var(--ink3);line-height:1.75;margin-top:26px}
   .share{background:none;border:1px solid var(--line);border-radius:11px;padding:11px;width:100%;font-family:inherit;font-size:14px;color:var(--ink2);cursor:pointer;margin-top:10px}
   @media(min-width:520px){
@@ -196,6 +215,24 @@
   .col-links li{margin:8px 0;font-size:14px;line-height:1.6}
   .col-links a{color:var(--plum);text-decoration:none;border-bottom:1px solid #cbb0b6}
   .col-links a:hover{border-bottom-color:var(--plum)}
+
+  /* 모바일 전용 하단 고정 CTA 바 (결과가 렌더되고 본 CTA가 화면 밖일 때만) */
+  .ctabar{display:none}
+  @media(max-width:600px){
+    .ctabar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;
+      background:rgba(255,253,249,.97);border-top:1px solid var(--line);
+      box-shadow:0 -6px 22px rgba(107,45,62,.13);
+      padding:9px 14px calc(9px + env(safe-area-inset-bottom,0px));
+      transform:translateY(115%);visibility:hidden;transition:transform .2s ease}
+    .ctabar.show{transform:none;visibility:visible}
+    .ctabar-in{display:flex;align-items:center;gap:10px;max-width:580px;margin:0 auto}
+    .ctabar-txt{flex:1;min-width:0;line-height:1.25}
+    .ctabar-txt b{display:block;font-size:15.5px;color:var(--ink)}
+    .ctabar-txt span{display:block;font-size:11.5px;color:var(--gold-ink);margin-top:2px}
+    .ctabar-btn{flex:none;background:linear-gradient(135deg,#c69c6d,#9a6f2e);color:#fffdf7;font-weight:800;
+      font-size:14px;padding:12px 15px;border-radius:11px;text-decoration:none;white-space:nowrap}
+    body.ctabar-on .wrap{padding-bottom:150px}
+  }
 </style>
 </head>
 <body>
@@ -335,22 +372,33 @@
 
     <div id="concernResult"></div>
 
-    <div class="card">
-      <p class="sec-title">2027년, 열두 띠 전체 관계</p>
-      <p class="small" style="margin:0">미(未)와 어떤 관계인지 전부 계산했습니다. 내 띠가 어디인지 확인해 보세요.</p>
-      <details class="zt"><summary>열두 띠 표 펼치기</summary><div id="ztable"></div></details>
-    </div>
-
     <div class="lock" id="lock">
       <p class="prod" id="lockProd"></p>
       <h3 id="lockTitle">큰 방향은 여기까지 짚었습니다</h3>
       <p id="lockNext">같은 여덟 글자라도 <b>어느 달에 문이 열리는지</b>가 결과를 가릅니다. 그 달들을 월별로 풀어 드리는 리포트입니다.</p>
+
+      <p class="calcap">리포트 본문 예시 · 2027 월별 캘린더</p>
+      <div class="calprev" id="calPrev">
+        <img src="sample_calendar_2027.png" alt="2027 정미년 리포트의 월별 캘린더 — 1월 행 예시" width="910" height="1287" loading="lazy" decoding="async">
+        <img class="cal-blur" src="sample_calendar_2027.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <div class="cal-veil"><div class="cal-lock">🔒 나머지 11달의 월별 흐름과 할 일·피할 일은 리포트에서 확인하세요</div></div>
+        <div class="cal-jan" aria-hidden="true"></div>
+      </div>
+      <p class="calnote">맨 위 1월 행은 리포트 그대로입니다. 2~12월 행은 잠금 처리했습니다.</p>
+
       <ul id="lockList"></ul>
-      <div class="price"><span>상세 리포트</span><b id="lockPrice"></b></div>
+      <div class="price"><span id="lockPriceLabel">상세 리포트 · A4 21쪽</span><b id="lockPrice"></b></div>
+      <p class="anchor" id="lockAnchor"></p>
       <a class="btn btn-gold" id="cta" href="#" target="_blank" rel="noopener">월별 흐름·상세 리포트 확인하기</a>
-      <p class="hint" style="margin-top:8px;color:var(--gold-ink)">※ 현재 크몽 심사 중입니다 (승인 즉시 개별 주문 연결)</p>
+      <p class="hint" id="lockNote" style="margin-top:10px;color:var(--gold-ink)"></p>
       <p class="hint" style="margin-top:6px">크몽에서 안전하게 결제됩니다 · 1회 결제, 자동결제 없음</p>
       <button class="share" id="share">친구에게 보내기</button>
+    </div>
+
+    <div class="card">
+      <p class="sec-title">2027년, 열두 띠 전체 관계</p>
+      <p class="small" style="margin:0">미(未)와 어떤 관계인지 전부 계산했습니다. 내 띠가 어디인지 확인해 보세요.</p>
+      <details class="zt"><summary>열두 띠 표 펼치기</summary><div id="ztable"></div></details>
     </div>
 
     <footer>
@@ -376,9 +424,17 @@
   </div>
 </div>
 
+<!-- 모바일 전용 하단 고정 CTA 바 -->
+<div class="ctabar" id="mobileCta" aria-hidden="true">
+  <div class="ctabar-in">
+    <div class="ctabar-txt"><b id="barPrice">10,000원</b><span id="barNote">12월 말까지 · 1월 1일부터 정가 15,000원</span></div>
+    <a class="ctabar-btn" id="barCta" href="#" target="_blank" rel="noopener">상세 리포트 보기 →</a>
+  </div>
+</div>
+
 <script src="lunar.js?v=20261219c"></script>
-<script src="saju_core.js?v=20261219e"></script>
-<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20261219e"><\/scr'+'ipt>'); }</script>
+<script src="saju_core.js?v=20261219f"></script>
+<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20261219f"><\/scr'+'ipt>'); }</script>
 <script>
 /* ---------- 화면 ---------- */
 (function(){
@@ -531,6 +587,8 @@
     var res = document.getElementById('result');
     res.classList.add('on');
     res.scrollIntoView({behavior:'smooth', block:'start'});
+    syncCtaBar();
+    if (typeof setTimeout === 'function') setTimeout(syncCtaBar, 320);
   }
 
   function recalcLast(){
@@ -594,11 +652,54 @@
     document.getElementById('lockProd').textContent = c.product;
     document.getElementById('lockTitle').textContent = pv.lock.title;
     document.getElementById('lockNext').innerHTML = pv.lock.next;
-    document.getElementById('lockList').innerHTML = c.lock.map(function(x){ return '<li>' + x + '</li>'; }).join('');
+    document.getElementById('lockList').innerHTML = S.lockListFor(r, state.concern, partner).map(function(x){ return '<li>' + x + '</li>'; }).join('');
+    document.getElementById('lockPriceLabel').textContent = '상세 리포트 · A4 ' + c.pages + '쪽';
     document.getElementById('lockPrice').textContent = c.price;
+    document.getElementById('lockAnchor').textContent = S.priceAnchor(c.key);
+    document.getElementById('lockNote').textContent = S.reportNote(c.key);
     var cta = document.getElementById('cta');
-    cta.href = S.kmongUrl(c.key);
+    cta.href = S.kmongCtaUrl(c.key, 'lock');
     cta.textContent = c.cta;
+
+    /* 모바일 하단 바 문구도 같은 상품·가격으로 맞춘다 */
+    var barCta = document.getElementById('barCta');
+    if (barCta) barCta.href = S.kmongCtaUrl(c.key, 'bar');
+    var barPrice = document.getElementById('barPrice');
+    if (barPrice) barPrice.textContent = c.price;
+    var barNote = document.getElementById('barNote');
+    if (barNote) barNote.textContent = '12월 말까지 · 1월 1일부터 정가 ' + c.listPrice;
+
+    syncCtaBar();
+    if (typeof setTimeout === 'function') setTimeout(syncCtaBar, 260);
+  }
+
+  /* ---------- 모바일 하단 고정 CTA 바: 결과가 렌더된 뒤, 본 CTA가 화면 밖일 때만 ---------- */
+  function syncCtaBar(){
+    var bar = document.getElementById('mobileCta');
+    if (!bar) return;
+    var res = document.getElementById('result');
+    var cta = document.getElementById('cta');
+    var rendered = !!(state.last && res && res.classList.contains('on'));
+    var inView = true;
+    var vhNow = (typeof window !== 'undefined' && window.innerHeight) ? window.innerHeight : 800;
+    if (rendered && res && typeof res.getBoundingClientRect === 'function') {
+      var rr = res.getBoundingClientRect();
+      inView = rr.top < vhNow && rr.bottom > 0;
+    }
+    var near = false;
+    if (rendered && cta && typeof cta.getBoundingClientRect === 'function') {
+      var rect = cta.getBoundingClientRect();
+      var vh = (typeof window !== 'undefined' && window.innerHeight) ? window.innerHeight : 800;
+      near = rect.top < vh - 16 && rect.bottom > 0;
+    }
+    var show = rendered && inView && !near;
+    bar.classList.toggle('show', show);
+    if (bar.setAttribute) bar.setAttribute('aria-hidden', show ? 'false' : 'true');
+    if (document.body && document.body.classList) document.body.classList.toggle('ctabar-on', show);
+  }
+  if (typeof window !== 'undefined' && window.addEventListener) {
+    window.addEventListener('scroll', syncCtaBar, { passive: true });
+    window.addEventListener('resize', syncCtaBar);
   }
 
   document.getElementById('share').addEventListener('click', function(){

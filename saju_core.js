@@ -258,7 +258,8 @@
       hook: '2027년, 내게 성사되는 일과 조심할 달',
       cta: '내 2027 월별 흐름·상세 리포트 확인하기',
       product: '2027 정미년 신년운세 · A4 21쪽',
-      price: '10,000원',
+      price: '10,000원', pages: 21, listPrice: '15,000원',
+      inline: '2027 월별 흐름 · 상세 리포트', noteName: '2027 정미년',
       lock: ['1~12월 월별 흐름과 실전 행동 지침', '2027년 정미(丁未) 운이 내 사주 여덟 글자에 들어오는 자리별 해석', '지금 서 있는 10년 큰 운(대운)과 다음 변곡점(3년)', '재물·직장·관계·건강 분야별 흐름', '피해야 할 달 · 잡아야 할 달 3개씩'],
       lockTitle: '{name}님의 큰 기운과 2027년 방향은 여기까지 짚었습니다',
       lockTitleAnon: '내 사주의 큰 기운과 2027년 방향은 여기까지 짚었습니다',
@@ -272,7 +273,8 @@
       hook: '이 사람과 나, 어디까지 갈 수 있을까',
       cta: '두 사람 속마음·시기 풀이 이어 보기',
       product: '두 사람 궁합 리포트 · A4 21쪽',
-      price: '19,000원',
+      price: '19,000원', pages: 21, listPrice: '25,000원',
+      inline: '두 사람 궁합 · 시기별 흐름 리포트', noteName: '두 사람 궁합',
       needsPartner: true,
       lock: ['두 사람 사주 여덟 글자 대조표', '중심 성향·생활 궁합·오행·관계·2027년 운 궁합 5가지 점수', '결혼·재회·소개에 유리한 달(2027~2028)', '상대의 속마음과 갈등이 생기는 지점', '관계를 살리는 대화법과 운을 풀어 주는 방법'],
       lockTitle: '두 분의 기본 합(合)과 부딪히는 결은 여기까지 보았습니다',
@@ -289,7 +291,8 @@
       hook: '아이는 언제, 어떤 기질로 올까',
       cta: '아이와의 인연·시기 풀이 이어 보기',
       product: '자녀운·임신운 리포트 · A4 21쪽',
-      price: '19,000원',
+      price: '19,000원', pages: 21, listPrice: '25,000원',
+      inline: '자녀운·임신 시기 리포트', noteName: '자녀운·임신운',
       lock: ['식상·관성으로 보는 자녀 인연의 두께', '임신·출산에 유리한 달과 피할 달', '아이의 기질과 양육 포인트', '태교·건강 관리 지침', '가족 관계에서 조심할 달'],
       lockTitle: '{name}님 사주의 자녀 인연과 2027년 흐름은 여기까지 짚었습니다',
       lockTitleAnon: '내 사주의 자녀 인연과 2027년 흐름은 여기까지 짚었습니다',
@@ -303,7 +306,8 @@
       hook: '지금 옮겨도 될까, 버텨야 할까',
       cta: '옮겨야 할 시기·월별 흐름 이어 보기',
       product: '이직·사업 집중 리포트 · A4 21쪽',
-      price: '10,000원',
+      price: '10,000원', pages: 21, listPrice: '15,000원',
+      inline: '이직·사업 월별 흐름 리포트', noteName: '이직·사업',
       lock: ['관성·재성·역마로 보는 직업 적성', '이직·창업에 유리한 달과 피할 달', '상사·동료 관계에서 생기는 변수', '나에게 맞는 사업 아이템의 결', '연봉·계약 협상 지침'],
       lockTitle: '{name}님의 직장·사업 기운과 2027년 방향은 여기까지 짚었습니다',
       lockTitleAnon: '내 사주의 직장·사업 기운과 2027년 방향은 여기까지 짚었습니다',
@@ -317,7 +321,8 @@
       hook: '올해 돈은 어디서 들어와 어디로 샐까',
       cta: '돈이 들어오는 달·새는 달 풀이 이어 보기',
       product: '재물 집중 리포트 · A4 22쪽',
-      price: '10,000원',
+      price: '10,000원', pages: 22, listPrice: '15,000원',
+      inline: '재물 들어오는 달·새는 달 리포트', noteName: '재물',
       lock: ['정재·편재로 보는 내 돈의 그릇', '2027년 돈이 들어오는 달 · 나가는 달', '투자 성향과 손실 위험 구간', '부업·수입원을 늘리는 포인트', '지출·계약에서 조심할 것'],
       lockTitle: '{name}님의 돈의 그릇과 2027년 흐름은 여기까지 짚었습니다',
       lockTitleAnon: '내 사주의 돈의 그릇과 2027년 흐름은 여기까지 짚었습니다',
@@ -337,6 +342,27 @@
     wealth: KMONG_PROFILE_URL
   };
   function kmongUrl(concern) { return KMONG_URLS[concern] || KMONG_URLS.newyear; }
+
+  /* CTA 출처 구분 파라미터 — 어느 CTA(인라인/잠금 카드/하단 바)로 왔는지 크몽에서 구분한다.
+     place: 'inline' | 'lock' | 'bar' */
+  var UTM_BASE = 'utm_source=today-saju&utm_medium=cta';
+  function kmongCtaUrl(concern, place) {
+    var u = kmongUrl(concern);
+    var q = UTM_BASE + (place ? '&utm_content=' + encodeURIComponent(place) : '');
+    return u + (u.indexOf('?') >= 0 ? '&' : '?') + q;
+  }
+
+  /** 가격 앵커 — 12월 말 판매가와 1월 1일 정가를 함께 보여 준다 */
+  function priceAnchor(concern) {
+    var c = metaFor(concern);
+    return '12월 말까지 ' + c.price + ' · 1월 1일부터 정가 ' + c.listPrice;
+  }
+
+  /** 아직 못 사는 인상을 주지 않는 안내 문구 */
+  function reportNote(concern) {
+    var c = metaFor(concern);
+    return '크몽 ‘오늘의노트’에서 ' + (c.noteName || c.anchor) + ' 상세 리포트를 만나 보실 수 있습니다 · 결제 후 24시간 이내 PDF 발송';
+  }
 
   /* -------------------------------------------------------------- 만세력 계산 */
   function validSolar(y, m, d) {
@@ -876,6 +902,59 @@
     return { title: title, next: next };
   }
 
+  /** 지금 서 있는 10년 큰 운 — 목차 문장에 방문자의 실제 계산값을 넣는다 */
+  function daYunSummary(r) {
+    var d = r.currentDaYun;
+    if (!d) return '';
+    var next = null;
+    (r.daYun || []).forEach(function (x) {
+      if (x.startYear > d.endYear && (!next || x.startYear < next.startYear)) next = x;
+    });
+    var s = '지금 서 있는 10년 큰 운 — ' + d.gz + ' 대운(' + d.startAge + '~' + d.endAge + '세, ' + d.startYear + '~' + d.endYear + '년)';
+    if (next) s += ' · 다음 변곡점 ' + next.startYear + '년 ' + next.gz + ' 대운';
+    return s;
+  }
+
+  function yeokmaCount(r) {
+    return ['寅', '申', '巳', '亥'].filter(function (z) {
+      return r.pillars.some(function (p) { return !p.unknown && p.zhi === z; });
+    }).length;
+  }
+
+  /** 잠금 카드 목차 — 기본 5줄에 방문자 사주의 실제 값(대운·십신 개수)을 얹는다 */
+  function lockListFor(r, concern, partner) {
+    var c = metaFor(concern);
+    var list = (c.lock || []).slice();
+    var g = r.sipGroups || {};
+    function set(i, v) { if (v && i >= 0 && i < list.length) list[i] = v; }
+    if (c.key === 'newyear') {
+      set(0, '2027년 <b>' + r.sip2027Name + '</b>이 들어오는 1~12월 월별 흐름과 실전 행동 지침');
+      set(2, daYunSummary(r));
+    } else if (c.key === 'love') {
+      if (partner) set(0, '나 ' + r.dayGanInfo.name + ' × 상대 ' + partner.dayGanInfo.name + ' · 여덟 글자 대조표');
+      else set(0, '내 여덟 글자와 관성 ' + g.관성 + ' · 식상 ' + g.식상 + '으로 보는 인연의 구조');
+    } else if (c.key === 'child') {
+      set(0, '식상 ' + g.식상 + ' · 관성 ' + g.관성 + '으로 보는 자녀 인연의 두께');
+    } else if (c.key === 'career') {
+      set(0, '관성 ' + g.관성 + ' · 재성 ' + g.재성 + ' · 역마 ' + yeokmaCount(r) + '로 보는 직업 적성');
+    } else if (c.key === 'wealth') {
+      set(0, '정재 ' + r.sipCount['정재'] + ' · 편재 ' + r.sipCount['편재'] + '로 보는 내 돈의 그릇');
+    }
+    return list;
+  }
+
+  /** 무료 풀이의 hookline 바로 아래에 붙는 인라인 CTA (가격·쪽수 표기) */
+  function inlineCtaHtml(r, concern, partner) {
+    var c = metaFor(concern);
+    var who = (r && r.name) ? esc(r.name) + '님의 ' : '내 ';
+    var noun = (c.key === 'love' && !partner) ? '연애 인연 · 시기별 흐름 리포트' : c.inline;
+    return '<div class="cta-inline">'
+      + '<a class="btn btn-gold" href="' + esc(kmongCtaUrl(c.key, 'inline')) + '" target="_blank" rel="noopener" data-cta="inline">'
+      + who + noun + ' 보기 <span class="nw">(' + c.price + ') →</span></a>'
+      + '<p class="cta-inline-note">A4 ' + c.pages + '쪽 · ' + priceAnchor(c.key) + ' · 1회 결제, 자동결제 없음</p>'
+      + '</div>';
+  }
+
   function buildPreview(r, concern, partner) {
     var m = metaFor(concern);
     var head = {
@@ -892,7 +971,7 @@
       career: '관성 ' + r.sipGroups.관성 + ' · 재성 ' + r.sipGroups.재성,
       wealth: '정재 ' + r.sipCount['정재'] + ' · 편재 ' + r.sipCount['편재']
     }[m.key];
-    return { html: head.html, summary: summary, concern: m, extra: head.extra || '',
+    return { html: head.html + inlineCtaHtml(r, m.key, partner), summary: summary, concern: m, extra: head.extra || '',
       lock: lockCopy(m.key, r.name, !!partner) };
   }
 
@@ -905,6 +984,8 @@
     zhiRelations: zhiRelations, relationsWith2027: relationsWith2027, relationScore: relationScore,
     relationLabel: relationLabel, relationTone: relationTone,
     shiShen: shiShen, josa: josa, sajuCalc: sajuCalc, compat: compat, buildPreview: buildPreview, lockCopy: lockCopy,
+    kmongCtaUrl: kmongCtaUrl, priceAnchor: priceAnchor, reportNote: reportNote,
+    lockListFor: lockListFor, inlineCtaHtml: inlineCtaHtml, daYunSummary: daYunSummary, yeokmaCount: yeokmaCount,
     pillarTable: pillarTable, elBar: elBar, elLegend: elLegend, allZodiacTable: allZodiacTable, sipMiniBars: sipMiniBars,
     sipNames: sipNames, relBadges: relBadges, stars: stars, esc: esc, elChip: elChip
   };
