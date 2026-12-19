@@ -377,8 +377,8 @@
 </div>
 
 <script src="lunar.js?v=20261219c"></script>
-<script src="saju_core.js?v=20261219d"></script>
-<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20261219d"><\/scr'+'ipt>'); }</script>
+<script src="saju_core.js?v=20261219e"></script>
+<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20261219e"><\/scr'+'ipt>'); }</script>
 <script>
 /* ---------- 화면 ---------- */
 (function(){
@@ -583,8 +583,9 @@
 
     var yEl = document.getElementById('yongshin');
     yEl.style.display = 'block';
-    yEl.innerHTML = '<b>용신 힌트 · ' + r.yongshin.group + '</b> ' + r.yongshin.reason
-      + ' 이 기운을 어떤 색·방위·습관으로 살릴지는 월지와 일지의 짜임에 따라 달라집니다.';
+    var ygName = { '조후': '계절 균형' }[r.yongshin.group] || r.yongshin.group;
+    yEl.innerHTML = '<b>내 사주에 필요한 기운(용신) · ' + ygName + '</b> ' + r.yongshin.reason
+      + ' 이 기운을 어떤 색·방위·습관으로 살릴지는 태어난 달과 날의 글자 짜임에 따라 달라집니다.';
 
     var pv = S.buildPreview(r, state.concern, partner);
     document.getElementById('concernResult').innerHTML = pv.html;
