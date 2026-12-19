@@ -2,7 +2,7 @@
  * 오늘의 사주 — 공용 계산·문구 코어 (브라우저 + Node 공용)
  *  - 만세력(lunar.js) 위에서 사주팔자·십신·오행·강약·용신·대운을 계산
  *  - 2027 정미년(丁未)과 12띠의 관계(육합·삼합·방합·충·형·파·해·원진)를 계산
- *  - 5대 고민 카테고리별 무료 맛보기 섹션을 HTML 문자열로 생성
+ *  - 5대 고민 카테고리별 무료 풀이 섹션을 HTML 문자열로 생성
  * 브라우저: <script src="lunar.js"></script> 뒤에 로드 → window.SAJU
  * Node    : const SAJU = require('./saju_core.js')
  * ========================================================================= */
@@ -235,7 +235,7 @@
       '양': '기르는 자리 — 준비와 학습으로 채웁니다.'
     },
 
-    /* 관계 해설 — 무료 미리보기와 PDF가 함께 쓴다 */
+    /* 관계 해설 — 무료 풀이와 PDF가 함께 쓴다 */
     rel: {
       '육합': '서로 다른 두 글자가 짝을 이뤄 하나로 묶이는 관계입니다. 사람과의 약속, 계약, 인연이 실제 결과로 이어지기 좋습니다.',
       '삼합': '세 글자가 힘을 모아 하나의 기운을 만드는 관계입니다. 같은 방향의 사람이 모여 일이 커지고, 미뤄 둔 일이 다시 움직입니다.',
@@ -256,10 +256,13 @@
       card: '올해 내게 성사되는 일과 조심할 달',
       previewTitle: '2027 정미년 · 내 사주의 총운',
       hook: '2027년, 내게 성사되는 일과 조심할 달',
-      cta: '내 2027 상세 풀이 받기',
+      cta: '내 2027 월별 흐름·상세 리포트 확인하기',
       product: '2027 정미년 신년운세 · A4 21쪽',
       price: '10,000원',
       lock: ['1~12월 월별 길흉과 실전 행동 지침', '세운 丁未가 내 사주 여덟 글자에 들어오는 자리별 해석', '지금 서 있는 대운과 다음 변곡점(3년)', '재물·직장·관계·건강 분야별 흐름', '피해야 할 달 · 잡아야 할 달 3개씩'],
+      lockTitle: '{name}님의 큰 기운과 2027년 방향은 여기까지 짚었습니다',
+      lockTitleAnon: '내 사주의 큰 기운과 2027년 방향은 여기까지 짚었습니다',
+      lockNext: '다만 같은 기운이라도 <b>어느 달에 기회가 열리고 어느 달을 건너뛰어야 하는지</b>는 월별 세운·대운이 겹치는 자리에서 갈립니다. 열두 달을 한 달씩 풀어, 잡아야 할 달과 건너뛰어야 할 달을 짚어 드립니다.',
       anchor: '2027 신년운세'
     },
     love: {
@@ -267,11 +270,16 @@
       card: '상대와의 궁합, 결혼·재회 시기',
       previewTitle: '두 사람의 궁합 · 연애운',
       hook: '이 사람과 나, 어디까지 갈 수 있을까',
-      cta: '두 사람 궁합 상세 풀이 받기',
+      cta: '두 사람 속마음·시기 풀이 이어 보기',
       product: '두 사람 궁합 리포트 · A4 21쪽',
       price: '19,000원',
       needsPartner: true,
       lock: ['두 사람 원국 여덟 글자 대조표', '일간·일지·오행·십신·세운 궁합 5축 점수', '결혼·재회·소개에 유리한 달(2027~2028)', '상대의 속마음과 갈등이 생기는 지점', '관계를 살리는 대화법과 개운법'],
+      lockTitle: '두 분의 기본 합(合)과 부딪히는 결은 여기까지 보았습니다',
+      lockNext: '다만 <b>상대가 겉으로 말하지 않는 속마음과, 두 분이 같은 문제로 다투기 쉬운 달</b>은 두 원국을 월 단위로 겹쳐 봐야 정확히 드러납니다.',
+      lockTitleAlone: '{name}님의 연애 성향과 인연의 문은 여기까지 짚었습니다',
+      lockTitleAloneAnon: '내 연애 성향과 인연의 문은 여기까지 짚었습니다',
+      lockNextAlone: '다만 <b>어느 시기에 인연이 들어오고, 어떤 사람에게 마음이 오래 머무는지</b>는 상대의 원국과 월별 세운을 함께 봐야 정확히 드러납니다.',
       anchor: '두 사람 궁합'
     },
     child: {
@@ -279,10 +287,13 @@
       card: '아이와의 인연, 임신·출산 시기',
       previewTitle: '자녀운 · 임신·출산의 흐름',
       hook: '아이는 언제, 어떤 기질로 올까',
-      cta: '자녀운 상세 풀이 받기',
+      cta: '아이와의 인연·시기 풀이 이어 보기',
       product: '자녀운·임신운 리포트 · A4 21쪽',
       price: '19,000원',
       lock: ['식상·관성으로 보는 자녀 인연의 두께', '임신·출산에 유리한 달과 피할 달', '아이의 기질과 양육 포인트', '태교·건강 관리 지침', '가족 관계에서 조심할 달'],
+      lockTitle: '{name}님 사주의 자녀 인연과 2027년 흐름은 여기까지 짚었습니다',
+      lockTitleAnon: '내 사주의 자녀 인연과 2027년 흐름은 여기까지 짚었습니다',
+      lockNext: '다만 <b>임신·출산의 기운이 열리는 달과 조심해야 할 달</b>은 월별 식상·관성이 대운과 겹치는 자리에서 갈립니다. 아이의 기질과 양육 포인트도 그 달들 위에서 더 선명해집니다.',
       anchor: '자녀운'
     },
     career: {
@@ -290,10 +301,13 @@
       card: '움직일 달, 사업의 문',
       previewTitle: '직장·이직·사업운',
       hook: '지금 옮겨도 될까, 버텨야 할까',
-      cta: '이직·사업 상세 풀이 받기',
+      cta: '옮겨야 할 시기·월별 흐름 이어 보기',
       product: '이직·사업 집중 리포트 · A4 21쪽',
       price: '10,000원',
       lock: ['관성·재성·역마로 보는 직업 적성', '이직·창업에 유리한 달과 피할 달', '상사·동료 관계에서 생기는 변수', '나에게 맞는 사업 아이템의 결', '연봉·계약 협상 지침'],
+      lockTitle: '{name}님의 직장·사업 기운과 2027년 방향은 여기까지 짚었습니다',
+      lockTitleAnon: '내 사주의 직장·사업 기운과 2027년 방향은 여기까지 짚었습니다',
+      lockNext: '다만 같은 관성이라도 <b>옮겨야 할 시기와 버텨야 할 달</b>은 월별 관성·역마가 대운과 겹치는 자리에서 갈립니다. 그 달에 무엇을 준비하고 누구와 조건을 맞출지도 함께 짚어 드립니다.',
       anchor: '이직·사업'
     },
     wealth: {
@@ -301,10 +315,13 @@
       card: '돈이 들어오는 달, 새는 달',
       previewTitle: '재물·금전의 흐름',
       hook: '올해 돈은 어디서 들어와 어디로 샐까',
-      cta: '재물 상세 풀이 받기',
+      cta: '돈이 들어오는 달·새는 달 풀이 이어 보기',
       product: '재물 집중 리포트 · A4 22쪽',
       price: '10,000원',
       lock: ['정재·편재로 보는 내 돈의 그릇', '2027년 돈이 들어오는 달 · 나가는 달', '투자 성향과 손실 위험 구간', '부업·수입원을 늘리는 포인트', '지출·계약에서 조심할 것'],
+      lockTitle: '{name}님의 돈의 그릇과 2027년 흐름은 여기까지 짚었습니다',
+      lockTitleAnon: '내 사주의 돈의 그릇과 2027년 흐름은 여기까지 짚었습니다',
+      lockNext: '다만 <b>돈이 들어오는 달과 새는 달</b>은 월별 재성·식상이 대운과 겹치는 자리에서 갈립니다. 투자에서 손실이 커지는 구간도 그 달들 위에서 드러납니다.',
       anchor: '재물운'
     }
   };
@@ -592,7 +609,7 @@
     return s;
   }
 
-  /* --------------------------------------------------- 카테고리별 맛보기 빌더 */
+  /* --------------------------------------------------- 카테고리별 무료 풀이 빌더 */
   function metaFor(concern) { return CONCERNS[concern] || CONCERNS.newyear; }
 
   function pillarTable(r) {
@@ -706,7 +723,7 @@
         + '<div><b>세운이 내게 들어오는 자리</b><p>' + r.sip2027.t + '</p></div>'
         + '<div><b>지금 서 있는 대운</b><p>' + dTxt + ' — 이 10년의 큰 방향 안에서 2027년을 읽어야 정확합니다.</p></div>'
         + '</div>'
-        + '<div class="hookline">정확한 <b>월별 타이밍</b>과 <b>피해야 할 달</b>, 실전 행동 지침은 상세 풀이에서 이어집니다.</div>'
+        + '<div class="hookline">여기까지가 2027년의 큰 틀입니다. 이 틀 위에서 <b>어느 달에 문이 열고 어느 달에 닫히는지</b>가 한 해의 결과를 가릅니다.</div>'
         + '</div>',
       extra: ''
     };
@@ -736,7 +753,7 @@
         + '<div class="gauge"><b>' + c.score + '</b><span>°C</span><i>' + c.label + '</i></div></div>'
         + '<div class="cmeter"><span style="width:' + c.score + '%"></span></div>'
         + '<div class="ctable">' + rows + '</div>'
-        + '<div class="hookline">결혼·재회 시기, 상대 속마음, 갈등이 생기는 달은 <b>상세 궁합 풀이</b>에서 월 단위로 나옵니다.</div>'
+        + '<div class="hookline">합(合)과 부딪히는 결은 위에서 보신 그대로입니다. 이 결이 <b>어느 달에 가까워지고 어느 달에 어긋나는지</b>가 두 사람의 한 해를 가릅니다.</div>'
         + '</div>';
     } else {
       partnerBlock =
@@ -778,7 +795,7 @@
         + '<div><b>지금 보이는 흐름</b><p>' + (sik >= 4 ? '아이를 돌보고 키우는 일에 에너지가 자연스럽게 나가는 구성입니다. 낳는 것뿐 아니라 기르는 일에서 성취가 큽니다.' : '자녀와의 인연은 특정 시기에 몰려 나타나는 편입니다. 무리하게 시기를 앞당기기보다 몸의 리듬을 먼저 보세요.') + '</p></div>'
         + '<div><b>주의할 지점</b><p>' + (gwan >= 5 ? '관성이 많아 책임이 몸에 먼저 옵니다. 임신·출산을 준비한다면 일과 몸의 부담을 먼저 줄이세요.' : (sik >= 4 ? '식상이 강해 말과 표현이 앞서면 가족 사이에 오해가 생깁니다. 한 번 더 다듬어 말하세요.' : '자녀 인연이 얇게 나왔다고 조바심을 내기보다, 몸의 리듬과 시기를 먼저 살피세요. 급하게 결정한 일은 오래 부담이 됩니다.')) + '</p></div>'
         + '</div>'
-        + '<div class="hookline">임신·출산에 유리한 달, 아이의 기질과 양육 포인트는 <b>상세 자녀운 풀이</b>에서 12개월 표로 나옵니다.</div>'
+        + '<div class="hookline">아이와의 인연은 식상과 시주로 보았습니다. 이 인연이 <b>어느 달에 열리고 어느 달에 몸을 쉬어 가야 하는지</b>가 시기를 가릅니다.</div>'
         + '</div>',
       extra: ''
     };
@@ -808,7 +825,7 @@
         + '<div><b>지금 대운의 방향</b><p>' + (d ? d.gz + ' 대운(' + d.shiShen + ') — ' + (d.shiShen === '정관' || d.shiShen === '편관' ? '조직 안에서 자리를 잡는 10년' : d.shiShen === '정재' || d.shiShen === '편재' ? '돈의 그릇을 키우는 10년' : d.shiShen === '정인' || d.shiShen === '편인' ? '배움과 자격으로 몸값을 올리는 10년' : '내 힘으로 판을 만드는 10년') : '대운 정보를 계산하지 못했습니다') + '</p></div>'
         + '<div><b>사업을 한다면</b><p>' + (jae >= 3 ? '재성이 있어 혼자 벌이는 장사보다, 물건과 사람을 연결하는 형태가 잘 맞습니다.' : '재성이 얇아 큰 자본을 넣는 사업은 위험합니다. 기술·서비스처럼 손과 시간으로 시작하는 쪽이 안전합니다.') + '</p></div>'
         + '</div>'
-        + '<div class="hookline">이직·창업에 유리한 달과 피할 달, 연봉 협상 지침은 <b>상세 이직·사업 풀이</b>에서 월 단위로 나옵니다.</div>'
+        + '<div class="hookline">직장·사업의 큰 방향은 위에서 보신 그대로입니다. 이 흐름 위에서 <b>어느 달에 움직이고 어느 달에 머물러야 하는지</b>가 한 해의 성과를 가릅니다.</div>'
         + '</div>',
       extra: ''
     };
@@ -839,10 +856,24 @@
               : '정재·편재가 ' + jeong + '개씩 고르게 있어 <b>정해진 수입과 한 번에 들어오는 돈</b>이 둘 다 있을 수 있습니다. 한쪽에 몰지 말고 두 길을 함께 두세요.'))) + '</p></div>'
         + '<div><b>새는 지점</b><p>' + (g.비겁 >= 4 ? '비겁이 많아 사람과의 일에서 돈이 샙니다. 보증·동업·지인 대여는 조건을 문서로 남기세요.' : r.counts['수'] >= 4 ? '수가 많아 생각과 이동에서 지출이 늘어납니다. 고정지출을 먼저 고정하세요.' : '지출은 크지 않지만, 기회가 왔을 때 판단이 늦어 놓치는 쪽을 조심하세요.') + '</p></div>'
         + '</div>'
-        + '<div class="hookline">돈이 들어오는 달·나가는 달, 투자 손실 위험 구간은 <b>상세 재물 풀이</b>에서 12개월 표로 나옵니다.</div>'
+        + '<div class="hookline">돈의 그릇과 2027년 흐름은 위에서 보신 그대로입니다. 이 그릇에 <b>어느 달에 돈이 차고 어느 달에 새는지</b>가 한 해의 잔고를 좌우합니다.</div>'
         + '</div>',
       extra: ''
     };
+  }
+
+  /** 리포트 안내 문구 — 무료 풀이 다음 깊이를 전문가 어조로 잇는다.
+   *  이름이 있으면 호칭을 붙이고, 없으면 익명 문구로 바꾼다. */
+  function lockCopy(concern, name, hasPartner) {
+    var c = metaFor(concern);
+    var alone = c.key === 'love' && !hasPartner;
+    var tpl = alone ? c.lockTitleAlone : c.lockTitle;
+    var anon = alone ? c.lockTitleAloneAnon : c.lockTitleAnon;
+    var next = alone ? c.lockNextAlone : c.lockNext;
+    var title;
+    if (tpl.indexOf('{name}') >= 0) title = name ? tpl.replace(/\{name\}/g, name) : (anon || tpl.replace(/\{name\}/g, '내'));
+    else title = tpl;
+    return { title: title, next: next };
   }
 
   function buildPreview(r, concern, partner) {
@@ -861,7 +892,8 @@
       career: '관성 ' + r.sipGroups.관성 + ' · 재성 ' + r.sipGroups.재성,
       wealth: '정재 ' + r.sipCount['정재'] + ' · 편재 ' + r.sipCount['편재']
     }[m.key];
-    return { html: head.html, summary: summary, concern: m, extra: head.extra || '' };
+    return { html: head.html, summary: summary, concern: m, extra: head.extra || '',
+      lock: lockCopy(m.key, r.name, !!partner) };
   }
 
   /* ---------------------------------------------------------------- 내보내기 */
@@ -872,7 +904,7 @@
     SIP_ORDER: SIP_ORDER, SIP_GROUP: SIP_GROUP, SIP_HANJA: SIP_HANJA,
     zhiRelations: zhiRelations, relationsWith2027: relationsWith2027, relationScore: relationScore,
     relationLabel: relationLabel, relationTone: relationTone,
-    shiShen: shiShen, josa: josa, sajuCalc: sajuCalc, compat: compat, buildPreview: buildPreview,
+    shiShen: shiShen, josa: josa, sajuCalc: sajuCalc, compat: compat, buildPreview: buildPreview, lockCopy: lockCopy,
     pillarTable: pillarTable, elBar: elBar, elLegend: elLegend, allZodiacTable: allZodiacTable, sipMiniBars: sipMiniBars,
     sipNames: sipNames, relBadges: relBadges, stars: stars, esc: esc, elChip: elChip
   };
