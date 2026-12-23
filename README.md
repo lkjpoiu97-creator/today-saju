@@ -32,7 +32,7 @@
 
 ## 결제 유도 구성 (CTA)
 
-1. **무료 풀이 안 인라인 CTA** — 고민별 풀이의 마지막 hookline 바로 아래. `{이름}님의 2027 월별 흐름 · 상세 리포트 보기 (10,000원) →`처럼 이름·상품·가격을 붙이고, 아래 줄에 `A4 21쪽 · 12월 말까지 10,000원 · 1월 1일부터 정가 15,000원`을 표기합니다.
+1. **무료 풀이 안 인라인 CTA** — 고민별 풀이의 마지막 hookline 바로 아래. `{이름}님의 2027 월별 흐름 · 상세 리포트 보기 (10,000원) →`처럼 이름·상품·가격을 붙이고, 아래 줄에 `A4 22쪽 · 12월 말까지 10,000원 · 1월 1일부터 정가 15,000원`을 표기합니다.
 2. **잠금 카드** — `sample_calendar_2027.png`로 2027 월별 캘린더를 보여 주고, 1월 행은 그대로·2~12월 행은 CSS 블러 + 반투명 오버레이로 가립니다. 목차 5줄에는 방문자의 실제 계산값(대운 연도·십신 개수·2027 세운 십신)이 들어갑니다.
 3. **가격 앵커** — 신년·이직·재물 10,000원(1월 1일부터 정가 15,000원), 궁합·자녀 19,000원(정가 25,000원). `1회 결제, 자동결제 없음` 병기.
 4. **모바일 하단 고정 바** — 600px 이하에서만. 결과가 렌더된 뒤, 잠금 카드의 본 CTA가 화면 밖일 때만 `position:fixed`로 떠오르고(안전영역 대응), 본 CTA가 보이면 사라집니다.
@@ -41,20 +41,22 @@ CTA 링크에는 `?utm_source=today-saju&utm_medium=cta&utm_content=inline|lock|
 
 ## 크몽 상품 URL
 
-`saju_core.js`의 `KMONG_URLS`가 CTA 목적지입니다. 상품 심사가 끝나면 각 상품 주소
-(`https://kmong.com/gig/상품번호`)로 값만 바꾸면 됩니다. 승인 전에는 판매자 프로필
-(`https://kmong.com/@오늘의노트`)로 연결됩니다.
+`saju_core.js`의 `KMONG_URLS`가 CTA 목적지입니다. 2026-12-23 크몽 판매 승인된 사주 5종의
+실제 공개 주소가 연결되어 있고, 판매자 프로필(`https://kmong.com/@오늘의노트`)은 하단
+‘크몽 오늘의노트’ 링크에 씁니다. 사주 칼럼 7쪽의 버튼도 각 고민에 맞는 상품 주소로 연결됩니다.
 
 ```js
 var KMONG_PROFILE_URL = 'https://kmong.com/@%EC%98%A4%EB%8A%98%EC%9D%98%EB%85%B8%ED%8A%B8';
 var KMONG_URLS = {
-  newyear: KMONG_PROFILE_URL,
-  love:    KMONG_PROFILE_URL,
-  child:   KMONG_PROFILE_URL,
-  career:  KMONG_PROFILE_URL,
-  wealth:  KMONG_PROFILE_URL
+  newyear: 'https://kmong.com/gig/935150',
+  love:    'https://kmong.com/gig/935292',
+  child:   'https://kmong.com/gig/935502',
+  career:  'https://kmong.com/gig/942134',
+  wealth:  'https://kmong.com/gig/942171'
 };
 ```
+
+- 신년운세 `#935150` 10,000원 · 궁합 `#935292` 19,000원 · 자녀운 `#935502` 19,000원 · 이직·사업 `#942134` 10,000원 · 재물 `#942171` 10,000원 (모두 A4 22쪽)
 
 ## 배포
 

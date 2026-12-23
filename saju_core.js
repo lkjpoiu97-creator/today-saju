@@ -257,8 +257,8 @@
       previewTitle: '2027 정미년 · 내 사주의 총운',
       hook: '2027년, 내게 성사되는 일과 조심할 달',
       cta: '내 2027 월별 흐름·상세 리포트 확인하기',
-      product: '2027 정미년 신년운세 · A4 21쪽',
-      price: '10,000원', pages: 21, listPrice: '15,000원',
+      product: '2027 정미년 신년운세 · A4 22쪽',
+      price: '10,000원', pages: 22, listPrice: '15,000원',
       inline: '2027 월별 흐름 · 상세 리포트', noteName: '2027 정미년',
       lock: ['1~12월 월별 흐름과 실전 행동 지침', '2027년 정미(丁未) 운이 내 사주 여덟 글자에 들어오는 자리별 해석', '지금 서 있는 10년 큰 운(대운)과 다음 변곡점(3년)', '재물·직장·관계·건강 분야별 흐름', '피해야 할 달 · 잡아야 할 달 3개씩'],
       lockTitle: '{name}님의 큰 기운과 2027년 방향은 여기까지 짚었습니다',
@@ -272,8 +272,8 @@
       previewTitle: '두 사람의 궁합 · 연애운',
       hook: '이 사람과 나, 어디까지 갈 수 있을까',
       cta: '두 사람 속마음·시기 풀이 이어 보기',
-      product: '두 사람 궁합 리포트 · A4 21쪽',
-      price: '19,000원', pages: 21, listPrice: '25,000원',
+      product: '두 사람 궁합 리포트 · A4 22쪽',
+      price: '19,000원', pages: 22, listPrice: '25,000원',
       inline: '두 사람 궁합 · 시기별 흐름 리포트', noteName: '두 사람 궁합',
       needsPartner: true,
       lock: ['두 사람 사주 여덟 글자 대조표', '중심 성향·생활 궁합·오행·관계·2027년 운 궁합 5가지 점수', '결혼·재회·소개에 유리한 달(2027~2028)', '상대의 속마음과 갈등이 생기는 지점', '관계를 살리는 대화법과 운을 풀어 주는 방법'],
@@ -290,8 +290,8 @@
       previewTitle: '자녀운 · 임신·출산의 흐름',
       hook: '아이는 언제, 어떤 기질로 올까',
       cta: '아이와의 인연·시기 풀이 이어 보기',
-      product: '자녀운·임신운 리포트 · A4 21쪽',
-      price: '19,000원', pages: 21, listPrice: '25,000원',
+      product: '자녀운·임신운 리포트 · A4 22쪽',
+      price: '19,000원', pages: 22, listPrice: '25,000원',
       inline: '자녀운·임신 시기 리포트', noteName: '자녀운·임신운',
       lock: ['식상·관성으로 보는 자녀 인연의 두께', '임신·출산에 유리한 달과 피할 달', '아이의 기질과 양육 포인트', '태교·건강 관리 지침', '가족 관계에서 조심할 달'],
       lockTitle: '{name}님 사주의 자녀 인연과 2027년 흐름은 여기까지 짚었습니다',
@@ -305,8 +305,8 @@
       previewTitle: '직장·이직·사업운',
       hook: '지금 옮겨도 될까, 버텨야 할까',
       cta: '옮겨야 할 시기·월별 흐름 이어 보기',
-      product: '이직·사업 집중 리포트 · A4 21쪽',
-      price: '10,000원', pages: 21, listPrice: '15,000원',
+      product: '이직·사업 집중 리포트 · A4 22쪽',
+      price: '10,000원', pages: 22, listPrice: '15,000원',
       inline: '이직·사업 월별 흐름 리포트', noteName: '이직·사업',
       lock: ['관성·재성·역마로 보는 직업 적성', '이직·창업에 유리한 달과 피할 달', '상사·동료 관계에서 생기는 변수', '나에게 맞는 사업 아이템의 결', '연봉·계약 협상 지침'],
       lockTitle: '{name}님의 직장·사업 기운과 2027년 방향은 여기까지 짚었습니다',
@@ -331,15 +331,15 @@
     }
   };
 
-  /* 크몽 상품 URL — 상품 승인 전에는 판매자 프로필로 보낸다.
-     승인 후 각 상품 주소(https://kmong.com/gig/935150 등)로 이 값만 갈아끼우면 된다. */
+  /* 크몽 상품 URL — 2026-12-23 17:36 사주 5종 판매 승인(판매중) 기준 실제 공개 주소.
+     KMONG_PROFILE_URL은 판매자 프로필(칼럼 하단 '크몽 오늘의노트' 링크와 같은 주소). */
   var KMONG_PROFILE_URL = 'https://kmong.com/@%EC%98%A4%EB%8A%98%EC%9D%98%EB%85%B8%ED%8A%B8';
   var KMONG_URLS = {
-    newyear: KMONG_PROFILE_URL,
-    love: KMONG_PROFILE_URL,
-    child: KMONG_PROFILE_URL,
-    career: KMONG_PROFILE_URL,
-    wealth: KMONG_PROFILE_URL
+    newyear: 'https://kmong.com/gig/935150',
+    love: 'https://kmong.com/gig/935292',
+    child: 'https://kmong.com/gig/935502',
+    career: 'https://kmong.com/gig/942134',
+    wealth: 'https://kmong.com/gig/942171'
   };
   function kmongUrl(concern) { return KMONG_URLS[concern] || KMONG_URLS.newyear; }
 
