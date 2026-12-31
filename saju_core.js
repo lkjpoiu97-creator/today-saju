@@ -256,14 +256,11 @@
       card: '올해 내게 성사되는 일과 조심할 달',
       previewTitle: '2027 정미년 · 내 사주의 총운',
       hook: '2027년, 내게 성사되는 일과 조심할 달',
-      cta: '내 2027 월별 흐름·상세 리포트 확인하기',
-      product: '2027 정미년 신년운세 · A4 22쪽',
-      price: '10,000원', pages: 22, listPrice: '15,000원',
-      inline: '2027 월별 흐름 · 상세 리포트', noteName: '2027 정미년',
-      lock: ['1~12월 월별 흐름과 실전 행동 지침', '2027년 정미(丁未) 운이 내 사주 여덟 글자에 들어오는 자리별 해석', '지금 서 있는 10년 큰 운(대운)과 다음 변곡점(3년)', '재물·직장·관계·건강 분야별 흐름', '피해야 할 달 · 잡아야 할 달 3개씩'],
+      product: '2027 정미년 내 일간 12달 체크리스트 · A4 16쪽 PDF',
+      price: '2,900원', pages: 16,
       lockTitle: '{name}님의 큰 기운과 2027년 방향은 여기까지 짚었습니다',
       lockTitleAnon: '내 사주의 큰 기운과 2027년 방향은 여기까지 짚었습니다',
-      lockNext: '다만 같은 기운이라도 <b>어느 달에 기회가 열리고 어느 달을 건너뛰어야 하는지</b>는 매달 들어오는 운과 큰 운의 흐름이 겹치는 자리에서 갈립니다. 열두 달을 한 달씩 풀어, 잡아야 할 달과 건너뛰어야 할 달을 짚어 드립니다.',
+      lockNext: '다만 같은 기운이라도 <b>어느 달에 기회가 열리고 어느 달을 건너뛰어야 하는지</b>는 매달 들어오는 월주의 십신에서 갈립니다. 그로블 「2027 정미년 내 일간 12달 체크리스트」(A4 16쪽 PDF · 2,900원)에 일간 열 가지의 1~12월 표를 담았습니다. 내 일간 쪽을 펼쳐 두고 달마다 체크해 보세요.',
       anchor: '2027 신년운세'
     },
     love: {
@@ -271,17 +268,14 @@
       card: '상대와의 궁합, 결혼·재회 시기',
       previewTitle: '두 사람의 궁합 · 연애운',
       hook: '이 사람과 나, 어디까지 갈 수 있을까',
-      cta: '두 사람 속마음·시기 풀이 이어 보기',
-      product: '두 사람 궁합 리포트 · A4 22쪽',
-      price: '19,000원', pages: 22, listPrice: '25,000원',
-      inline: '두 사람 궁합 · 시기별 흐름 리포트', noteName: '두 사람 궁합',
+      product: '2027 정미년 내 일간 12달 체크리스트 · A4 16쪽 PDF',
+      price: '2,900원', pages: 16,
       needsPartner: true,
-      lock: ['두 사람 사주 여덟 글자 대조표', '중심 성향·생활 궁합·오행·관계·2027년 운 궁합 5가지 점수', '결혼·재회·소개에 유리한 달(2027~2028)', '상대의 속마음과 갈등이 생기는 지점', '관계를 살리는 대화법과 운을 풀어 주는 방법'],
       lockTitle: '두 분의 기본 합(合)과 부딪히는 결은 여기까지 보았습니다',
-      lockNext: '다만 <b>상대가 겉으로 말하지 않는 속마음과, 두 분이 같은 문제로 다투기 쉬운 달</b>은 두 사람의 사주 여덟 글자를 달 단위로 겹쳐 봐야 정확히 드러납니다.',
+      lockNext: '다만 <b>상대가 겉으로 말하지 않는 속마음과, 두 분이 같은 문제로 다투기 쉬운 달</b>은 두 사람의 사주 여덟 글자를 달 단위로 겹쳐 봐야 정확히 드러납니다. 그로블 「2027 정미년 내 일간 12달 체크리스트」(A4 16쪽 PDF · 2,900원)에는 일간 열 가지의 1~12월 표가 있어, 두 분의 일간 쪽을 나란히 펼쳐 두고 달마다 견줘 볼 수 있습니다.',
       lockTitleAlone: '{name}님의 연애 성향과 인연의 문은 여기까지 짚었습니다',
       lockTitleAloneAnon: '내 연애 성향과 인연의 문은 여기까지 짚었습니다',
-      lockNextAlone: '다만 <b>어느 시기에 인연이 들어오고, 어떤 사람에게 마음이 오래 머무는지</b>는 상대의 사주 여덟 글자와 매달 들어오는 운을 함께 봐야 정확히 드러납니다.',
+      lockNextAlone: '다만 <b>어느 시기에 인연이 들어오고, 어떤 사람에게 마음이 오래 머무는지</b>는 상대의 사주 여덟 글자와 매달 들어오는 운을 함께 봐야 정확히 드러납니다. 그로블 「2027 정미년 내 일간 12달 체크리스트」(A4 16쪽 PDF · 2,900원)에서 내 일간의 1~12월 표를 먼저 펼쳐 보세요.',
       anchor: '두 사람 궁합'
     },
     child: {
@@ -289,14 +283,11 @@
       card: '아이와의 인연, 임신·출산 시기',
       previewTitle: '자녀운 · 임신·출산의 흐름',
       hook: '아이는 언제, 어떤 기질로 올까',
-      cta: '아이와의 인연·시기 풀이 이어 보기',
-      product: '자녀운·임신운 리포트 · A4 22쪽',
-      price: '19,000원', pages: 22, listPrice: '25,000원',
-      inline: '자녀운·임신 시기 리포트', noteName: '자녀운·임신운',
-      lock: ['식상·관성으로 보는 자녀 인연의 두께', '임신·출산에 유리한 달과 피할 달', '아이의 기질과 양육 포인트', '태교·건강 관리 지침', '가족 관계에서 조심할 달'],
+      product: '2027 정미년 내 일간 12달 체크리스트 · A4 16쪽 PDF',
+      price: '2,900원', pages: 16,
       lockTitle: '{name}님 사주의 자녀 인연과 2027년 흐름은 여기까지 짚었습니다',
       lockTitleAnon: '내 사주의 자녀 인연과 2027년 흐름은 여기까지 짚었습니다',
-      lockNext: '다만 <b>임신·출산의 기운이 열리는 달과 조심해야 할 달</b>은 매달 들어오는 자녀·책임의 기운(식상·관성)이 큰 운의 흐름과 겹치는 자리에서 갈립니다. 아이의 기질과 양육 포인트도 그 달들 위에서 더 선명해집니다.',
+      lockNext: '다만 <b>임신·출산의 기운이 열리는 달과 조심해야 할 달</b>은 매달 들어오는 자녀·책임의 기운(식상·관성)이 월주와 겹치는 자리에서 갈립니다. 그로블 「2027 정미년 내 일간 12달 체크리스트」(A4 16쪽 PDF · 2,900원)에 일간 열 가지의 1~12월 표를 담았습니다.',
       anchor: '자녀운'
     },
     career: {
@@ -304,14 +295,11 @@
       card: '움직일 달, 사업의 문',
       previewTitle: '직장·이직·사업운',
       hook: '지금 옮겨도 될까, 버텨야 할까',
-      cta: '옮겨야 할 시기·월별 흐름 이어 보기',
-      product: '이직·사업 집중 리포트 · A4 22쪽',
-      price: '10,000원', pages: 22, listPrice: '15,000원',
-      inline: '이직·사업 월별 흐름 리포트', noteName: '이직·사업',
-      lock: ['관성·재성·역마로 보는 직업 적성', '이직·창업에 유리한 달과 피할 달', '상사·동료 관계에서 생기는 변수', '나에게 맞는 사업 아이템의 결', '연봉·계약 협상 지침'],
+      product: '2027 정미년 내 일간 12달 체크리스트 · A4 16쪽 PDF',
+      price: '2,900원', pages: 16,
       lockTitle: '{name}님의 직장·사업 기운과 2027년 방향은 여기까지 짚었습니다',
       lockTitleAnon: '내 사주의 직장·사업 기운과 2027년 방향은 여기까지 짚었습니다',
-      lockNext: '다만 같은 관성이라도 <b>옮겨야 할 시기와 버텨야 할 달</b>은 매달 들어오는 직장·이동의 기운(관성·역마)이 큰 운의 흐름과 겹치는 자리에서 갈립니다. 그 달에 무엇을 준비하고 누구와 조건을 맞출지도 함께 짚어 드립니다.',
+      lockNext: '다만 같은 관성이라도 <b>옮겨야 할 시기와 버텨야 할 달</b>은 매달 들어오는 직장·이동의 기운(관성·역마)이 월주와 겹치는 자리에서 갈립니다. 그로블 「2027 정미년 내 일간 12달 체크리스트」(A4 16쪽 PDF · 2,900원)에 일간 열 가지의 1~12월 표를 담았습니다.',
       anchor: '이직·사업'
     },
     wealth: {
@@ -319,49 +307,30 @@
       card: '돈이 들어오는 달, 새는 달',
       previewTitle: '재물·금전의 흐름',
       hook: '올해 돈은 어디서 들어와 어디로 샐까',
-      cta: '돈이 들어오는 달·새는 달 풀이 이어 보기',
-      product: '재물 집중 리포트 · A4 22쪽',
-      price: '10,000원', pages: 22, listPrice: '15,000원',
-      inline: '재물 들어오는 달·새는 달 리포트', noteName: '재물',
-      lock: ['정재·편재로 보는 내 돈의 그릇', '2027년 돈이 들어오는 달 · 나가는 달', '투자 성향과 손실 위험 구간', '부업·수입원을 늘리는 포인트', '지출·계약에서 조심할 것'],
+      product: '2027 정미년 내 일간 12달 체크리스트 · A4 16쪽 PDF',
+      price: '2,900원', pages: 16,
       lockTitle: '{name}님의 돈의 그릇과 2027년 흐름은 여기까지 짚었습니다',
       lockTitleAnon: '내 사주의 돈의 그릇과 2027년 흐름은 여기까지 짚었습니다',
-      lockNext: '다만 <b>돈이 들어오는 달과 새는 달</b>은 매달 들어오는 돈의 기운(재성·식상)이 큰 운의 흐름과 겹치는 자리에서 갈립니다. 투자에서 손실이 커지는 구간도 그 달들 위에서 드러납니다.',
+      lockNext: '다만 <b>돈이 들어오는 달과 새는 달</b>은 매달 들어오는 돈의 기운(재성·식상)이 월주와 겹치는 자리에서 갈립니다. 그로블 「2027 정미년 내 일간 12달 체크리스트」(A4 16쪽 PDF · 2,900원)에 일간 열 가지의 1~12월 표를 담았습니다.',
       anchor: '재물운'
     }
   };
 
-  /* 크몽 상품 URL — 2026-12-23 17:36 사주 5종 판매 승인(판매중) 기준 실제 공개 주소.
-     KMONG_PROFILE_URL은 판매자 프로필(칼럼 하단 '크몽 오늘의노트' 링크와 같은 주소). */
-  var KMONG_PROFILE_URL = 'https://kmong.com/@%EC%98%A4%EB%8A%98%EC%9D%98%EB%85%B8%ED%8A%B8';
-  var KMONG_URLS = {
-    newyear: 'https://kmong.com/gig/935150',
-    love: 'https://kmong.com/gig/935292',
-    child: 'https://kmong.com/gig/935502',
-    career: 'https://kmong.com/gig/942134',
-    wealth: 'https://kmong.com/gig/942171'
-  };
-  function kmongUrl(concern) { return KMONG_URLS[concern] || KMONG_URLS.newyear; }
+  /* 그로블 판매 상품 — 「2027 정미년 내 일간 12달 체크리스트」(A4 16쪽 PDF · 2,900원).
+     고민 다섯 갈래가 모두 이 상품 하나, 같은 주소 하나로 연결된다. */
+  var GROBLE_URL = 'https://www.groble.im/products/Jv4FkR';
+  var GROBLE_CTA = '2027 내 일간 12달 체크리스트 보기 (₩2,900 · 그로블)';
+  function grobleUrl(concern) { return GROBLE_URL; }
+  function grobleCtaUrl(concern, place) { return GROBLE_URL; }
 
-  /* CTA 출처 구분 파라미터 — 어느 CTA(인라인/잠금 카드/하단 바)로 왔는지 크몽에서 구분한다.
-     place: 'inline' | 'lock' | 'bar' */
-  var UTM_BASE = 'utm_source=today-saju&utm_medium=cta';
-  function kmongCtaUrl(concern, place) {
-    var u = kmongUrl(concern);
-    var q = UTM_BASE + (place ? '&utm_content=' + encodeURIComponent(place) : '');
-    return u + (u.indexOf('?') >= 0 ? '&' : '?') + q;
-  }
-
-  /** 가격 앵커 — 신년 시즌 판매가와 정가를 함께 보여 준다 */
+  /** 가격·분량 앵커 — 실제 그로블 상품 사실(16쪽 PDF · 2,900원)만 적는다. 정가·할인가 같은 앵커는 쓰지 않는다. */
   function priceAnchor(concern) {
-    var c = metaFor(concern);
-    return '정가 ' + c.listPrice + ' → 신년 시즌 ' + c.price;
+    return 'A4 16쪽 PDF · 2,900원';
   }
 
-  /** 아직 못 사는 인상을 주지 않는 안내 문구 */
+  /** 상품 안내 문구 — 그로블 ‘여덟 글자 노트’ */
   function reportNote(concern) {
-    var c = metaFor(concern);
-    return '크몽 ‘오늘의노트’에서 ' + (c.noteName || c.anchor) + ' 상세 리포트를 만나 보실 수 있습니다 · 결제 후 24시간 이내 PDF 발송';
+    return '그로블 ‘여덟 글자 노트’에서 「2027 정미년 내 일간 12달 체크리스트」(A4 16쪽 PDF · 2,900원)를 만나 보실 수 있습니다 · 결제 즉시 PDF 다운로드';
   }
 
   /* -------------------------------------------------------------- 만세력 계산 */
@@ -921,37 +890,27 @@
     }).length;
   }
 
-  /** 잠금 카드 목차 — 기본 5줄에 방문자 사주의 실제 값(대운·십신 개수)을 얹는다 */
+  /** 체크리스트 목차 — 상품 16쪽 구성 그대로에 방문자 일간의 쪽수를 얹는다 */
+  var DAY_PAGE = { '甲': 5, '乙': 6, '丙': 7, '丁': 8, '戊': 9, '己': 10, '庚': 11, '辛': 12, '壬': 13, '癸': 14 };
   function lockListFor(r, concern, partner) {
-    var c = metaFor(concern);
-    var list = (c.lock || []).slice();
-    var g = r.sipGroups || {};
-    function set(i, v) { if (v && i >= 0 && i < list.length) list[i] = v; }
-    if (c.key === 'newyear') {
-      set(0, '2027년 <b>' + r.sip2027Name + '</b>이 들어오는 1~12월 월별 흐름과 실전 행동 지침');
-      set(2, daYunSummary(r));
-    } else if (c.key === 'love') {
-      if (partner) set(0, '나 ' + r.dayGanInfo.name + ' × 상대 ' + partner.dayGanInfo.name + ' · 여덟 글자 대조표');
-      else set(0, '내 여덟 글자와 관성 ' + g.관성 + ' · 식상 ' + g.식상 + '으로 보는 인연의 구조');
-    } else if (c.key === 'child') {
-      set(0, '식상 ' + g.식상 + ' · 관성 ' + g.관성 + '으로 보는 자녀 인연의 두께');
-    } else if (c.key === 'career') {
-      set(0, '관성 ' + g.관성 + ' · 재성 ' + g.재성 + ' · 역마 ' + yeokmaCount(r) + '로 보는 직업 적성');
-    } else if (c.key === 'wealth') {
-      set(0, '정재 ' + r.sipCount['정재'] + ' · 편재 ' + r.sipCount['편재'] + '로 보는 내 돈의 그릇');
-    }
-    return list;
+    var page = (r && r.dayGan) ? DAY_PAGE[r.dayGan] : 0;
+    var gan = (r && r.dayGanInfo && r.dayGanInfo.name) ? r.dayGanInfo.name : '내 일간';
+    return [
+      '2027 정미년 24절기 달력 — 달이 바뀌는 절기 시각과 월주 (3쪽)',
+      '10일간 한눈에 보기 — 2027년 한 줄·밀어붙일 1가지·조심할 1가지 (4쪽)',
+      (page ? '<b>' + gan + ' ' + page + '쪽</b>' : '<b>내 일간 1쪽</b>') + ' — 2027년 한 줄 요약과 1~12월 표',
+      '열두 달 표 — 달마다 절기 구간·월주·겉과 속의 십신·이 달의 결·이달의 체크',
+      '나의 2027년 한 해 메모장 — 열두 달에 직접 적는 칸 (15쪽)'
+    ];
   }
 
   /** 무료 풀이의 hookline 바로 아래에 붙는 인라인 CTA (가격·쪽수 표기) */
   function inlineCtaHtml(r, concern, partner) {
     var c = metaFor(concern);
-    var who = (r && r.name) ? esc(r.name) + '님의 ' : '내 ';
-    var noun = (c.key === 'love' && !partner) ? '연애 인연 · 시기별 흐름 리포트' : c.inline;
     return '<div class="cta-inline">'
-      + '<a class="btn btn-gold" href="' + esc(kmongCtaUrl(c.key, 'inline')) + '" target="_blank" rel="noopener" data-cta="inline">'
-      + who + noun + ' 보기 <span class="nw">(' + c.price + ') →</span></a>'
-      + '<p class="cta-inline-note">A4 ' + c.pages + '쪽 · ' + priceAnchor(c.key) + ' · 1회 결제, 자동결제 없음</p>'
+      + '<a class="btn btn-gold" href="' + esc(GROBLE_URL) + '" target="_blank" rel="noopener noreferrer" data-cta="inline">'
+      + '2027 내 일간 12달 체크리스트 보기 <span class="nw">(₩2,900 · 그로블) →</span></a>'
+      + '<p class="cta-inline-note">' + priceAnchor(c.key) + ' · 1회 결제, 자동결제 없음</p>'
       + '</div>';
   }
 
@@ -979,12 +938,12 @@
   return {
     GAN: GAN, ZHI: ZHI, GAN_EL: GAN_EL, ZHI_EL: ZHI_EL, GAN_KOR: GAN_KOR, ZHI_KOR: ZHI_KOR,
     ZHI_ANIMAL: ZHI_ANIMAL, EL_COLOR: EL_COLOR, EL_KOR: EL_KOR, HIDE_GAN: HIDE_GAN,
-    SAJU_TEXT: SAJU_TEXT, CONCERNS: CONCERNS, KMONG_URLS: KMONG_URLS, kmongUrl: kmongUrl,
+    SAJU_TEXT: SAJU_TEXT, CONCERNS: CONCERNS, GROBLE_URL: GROBLE_URL, GROBLE_CTA: GROBLE_CTA, grobleUrl: grobleUrl,
     SIP_ORDER: SIP_ORDER, SIP_GROUP: SIP_GROUP, SIP_HANJA: SIP_HANJA,
     zhiRelations: zhiRelations, relationsWith2027: relationsWith2027, relationScore: relationScore,
     relationLabel: relationLabel, relationTone: relationTone,
     shiShen: shiShen, josa: josa, sajuCalc: sajuCalc, compat: compat, buildPreview: buildPreview, lockCopy: lockCopy,
-    kmongCtaUrl: kmongCtaUrl, priceAnchor: priceAnchor, reportNote: reportNote,
+    grobleCtaUrl: grobleCtaUrl, priceAnchor: priceAnchor, reportNote: reportNote,
     lockListFor: lockListFor, inlineCtaHtml: inlineCtaHtml, daYunSummary: daYunSummary, yeokmaCount: yeokmaCount,
     pillarTable: pillarTable, elBar: elBar, elLegend: elLegend, allZodiacTable: allZodiacTable, sipMiniBars: sipMiniBars,
     sipNames: sipNames, relBadges: relBadges, stars: stars, esc: esc, elChip: elChip

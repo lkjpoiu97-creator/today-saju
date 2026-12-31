@@ -186,14 +186,14 @@
   .cta-inline .nw{white-space:nowrap}
   .cta-inline-note{font-size:12px;color:var(--gold-ink);text-align:center;margin:8px 0 0;line-height:1.55}
 
-  /* 리포트 캘린더 미리보기 */
+  /* 체크리스트 미리보기 */
   .calcap{font-size:12px;color:var(--gold-ink);font-weight:800;margin:0 0 8px;letter-spacing:.02em}
   .calprev{position:relative;margin:0 0 6px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fffdf9}
   .calprev>img{display:block;width:100%;height:auto}
-  .calprev .cal-blur{position:absolute;inset:0;width:100%;height:100%;clip-path:inset(16.2% 0 0 0);filter:blur(2px) contrast(1.1)}
-  .calprev .cal-veil{position:absolute;left:0;right:0;top:16.2%;bottom:0;display:flex;align-items:center;justify-content:center;padding:12px 14px;
+  .calprev .cal-blur{position:absolute;inset:0;width:100%;height:100%;clip-path:inset(43.2% 0 0 0);filter:blur(2px) contrast(1.1)}
+  .calprev .cal-veil{position:absolute;left:0;right:0;top:43.2%;bottom:0;display:flex;align-items:center;justify-content:center;padding:12px 14px;
     background:linear-gradient(180deg,rgba(255,253,249,.12),rgba(255,253,249,.40) 42%,rgba(255,253,249,.58))}
-  .calprev .cal-jan{position:absolute;left:.6%;right:.6%;top:8.2%;height:8%;border:1.6px solid rgba(184,134,11,.5);border-radius:7px;box-shadow:0 0 0 2px rgba(255,255,255,.55);pointer-events:none}
+  .calprev .cal-jan{position:absolute;left:7.2%;right:7.5%;top:35.1%;height:8.5%;border:1.6px solid rgba(184,134,11,.5);border-radius:7px;box-shadow:0 0 0 2px rgba(255,255,255,.55);pointer-events:none}
   .calprev .cal-lock{font-size:12.5px;font-weight:800;color:var(--plum);text-align:center;line-height:1.6;
     background:rgba(255,253,249,.95);border:1px solid #e6d2d7;border-radius:11px;padding:10px 12px;box-shadow:0 3px 12px rgba(107,45,62,.10)}
   .calnote{font-size:11.5px;color:var(--ink3);margin:8px 0 16px;line-height:1.55}
@@ -375,23 +375,23 @@
     <div class="lock" id="lock">
       <p class="prod" id="lockProd"></p>
       <h3 id="lockTitle">큰 방향은 여기까지 짚었습니다</h3>
-      <p id="lockNext">같은 여덟 글자라도 <b>어느 달에 문이 열리는지</b>가 결과를 가릅니다. 그 달들을 월별로 풀어 드리는 리포트입니다.</p>
+      <p id="lockNext">같은 여덟 글자라도 <b>어느 달에 문이 열리는지</b>가 결과를 가릅니다. 그 열두 달을 일간별 표로 담은 체크리스트가 그로블에 있습니다.</p>
 
-      <p class="calcap">리포트 본문 예시 · 2027 월별 캘린더</p>
+      <p class="calcap">체크리스트 본문 예시 · 갑(甲)목 5쪽 12달 표</p>
       <div class="calprev" id="calPrev">
-        <img src="sample_calendar_2027.png" alt="2027 정미년 리포트의 월별 캘린더 — 1월 행 예시" width="910" height="1287" loading="lazy" decoding="async">
-        <img class="cal-blur" src="sample_calendar_2027.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
-        <div class="cal-veil"><div class="cal-lock">🔒 나머지 11달의 월별 흐름과 할 일·피할 일은 리포트에서 확인하세요</div></div>
+        <img src="sample_checklist_2027.png" alt="2027 정미년 내 일간 12달 체크리스트 — 갑(甲)목 5쪽 12달 표" width="910" height="1287" loading="lazy" decoding="async">
+        <img class="cal-blur" src="sample_checklist_2027.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <div class="cal-veil"><div class="cal-lock">🔒 3월~12월 열 달의 이 달의 결·이달의 체크는 체크리스트에서 확인하세요</div></div>
         <div class="cal-jan" aria-hidden="true"></div>
       </div>
-      <p class="calnote">맨 위 1월 행은 리포트 그대로입니다. 2~12월 행은 잠금 처리했습니다.</p>
+      <p class="calnote">갑(甲)목 5쪽의 1~2월 행은 본문 그대로입니다. 3~12월 행은 잠금 처리했습니다.</p>
 
       <ul id="lockList"></ul>
-      <div class="price"><span id="lockPriceLabel">상세 리포트 · A4 22쪽</span><b id="lockPrice"></b></div>
+      <div class="price"><span id="lockPriceLabel">체크리스트 · A4 16쪽 PDF</span><b id="lockPrice"></b></div>
       <p class="anchor" id="lockAnchor"></p>
-      <a class="btn btn-gold" id="cta" href="#" target="_blank" rel="noopener">월별 흐름·상세 리포트 확인하기</a>
+      <a class="btn btn-gold" id="cta" href="https://www.groble.im/products/Jv4FkR" target="_blank" rel="noopener noreferrer">2027 내 일간 12달 체크리스트 보기 (₩2,900 · 그로블)</a>
       <p class="hint" id="lockNote" style="margin-top:10px;color:var(--gold-ink)"></p>
-      <p class="hint" style="margin-top:6px">크몽에서 안전하게 결제됩니다 · 1회 결제, 자동결제 없음</p>
+      <p class="hint" style="margin-top:6px">그로블에서 안전하게 결제됩니다 · 1회 결제, 자동결제 없음 · 결제 즉시 PDF 다운로드</p>
       <button class="share" id="share">친구에게 보내기</button>
     </div>
 
@@ -427,14 +427,14 @@
 <!-- 모바일 전용 하단 고정 CTA 바 -->
 <div class="ctabar" id="mobileCta" aria-hidden="true">
   <div class="ctabar-in">
-    <div class="ctabar-txt"><b id="barPrice">10,000원</b><span id="barNote">신년 시즌 특가 · 정가 15,000원</span></div>
-    <a class="ctabar-btn" id="barCta" href="#" target="_blank" rel="noopener">상세 리포트 보기 →</a>
+    <div class="ctabar-txt"><b id="barPrice">2,900원</b><span id="barNote">A4 16쪽 PDF · 그로블</span></div>
+    <a class="ctabar-btn" id="barCta" href="https://www.groble.im/products/Jv4FkR" target="_blank" rel="noopener noreferrer">체크리스트 보기 →</a>
   </div>
 </div>
 
 <script src="lunar.js?v=20261219c"></script>
-<script src="saju_core.js?v=20261231a"></script>
-<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20261231a"><\/scr'+'ipt>'); }</script>
+<script src="saju_core.js?v=20270101a"></script>
+<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20270101a"><\/scr'+'ipt>'); }</script>
 <script>
 /* ---------- 화면 ---------- */
 (function(){
@@ -653,21 +653,21 @@
     document.getElementById('lockTitle').textContent = pv.lock.title;
     document.getElementById('lockNext').innerHTML = pv.lock.next;
     document.getElementById('lockList').innerHTML = S.lockListFor(r, state.concern, partner).map(function(x){ return '<li>' + x + '</li>'; }).join('');
-    document.getElementById('lockPriceLabel').textContent = '상세 리포트 · A4 ' + c.pages + '쪽';
+    document.getElementById('lockPriceLabel').textContent = '체크리스트 · A4 ' + c.pages + '쪽 PDF';
     document.getElementById('lockPrice').textContent = c.price;
     document.getElementById('lockAnchor').textContent = S.priceAnchor(c.key);
     document.getElementById('lockNote').textContent = S.reportNote(c.key);
     var cta = document.getElementById('cta');
-    cta.href = S.kmongCtaUrl(c.key, 'lock');
-    cta.textContent = c.cta;
+    cta.href = S.grobleCtaUrl(c.key, 'lock');
+    cta.textContent = S.GROBLE_CTA;
 
     /* 모바일 하단 바 문구도 같은 상품·가격으로 맞춘다 */
     var barCta = document.getElementById('barCta');
-    if (barCta) barCta.href = S.kmongCtaUrl(c.key, 'bar');
+    if (barCta) barCta.href = S.grobleCtaUrl(c.key, 'bar');
     var barPrice = document.getElementById('barPrice');
     if (barPrice) barPrice.textContent = c.price;
     var barNote = document.getElementById('barNote');
-    if (barNote) barNote.textContent = '신년 시즌 특가 · 정가 ' + c.listPrice;
+    if (barNote) barNote.textContent = 'A4 ' + c.pages + '쪽 PDF · 그로블';
 
     syncCtaBar();
     if (typeof setTimeout === 'function') setTimeout(syncCtaBar, 260);
