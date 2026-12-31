@@ -352,10 +352,10 @@
     return u + (u.indexOf('?') >= 0 ? '&' : '?') + q;
   }
 
-  /** 가격 앵커 — 12월 말 판매가와 1월 1일 정가를 함께 보여 준다 */
+  /** 가격 앵커 — 신년 시즌 판매가와 정가를 함께 보여 준다 */
   function priceAnchor(concern) {
     var c = metaFor(concern);
-    return '12월 말까지 ' + c.price + ' · 1월 1일부터 정가 ' + c.listPrice;
+    return '정가 ' + c.listPrice + ' → 신년 시즌 ' + c.price;
   }
 
   /** 아직 못 사는 인상을 주지 않는 안내 문구 */

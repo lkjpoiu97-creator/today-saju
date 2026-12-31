@@ -427,14 +427,14 @@
 <!-- 모바일 전용 하단 고정 CTA 바 -->
 <div class="ctabar" id="mobileCta" aria-hidden="true">
   <div class="ctabar-in">
-    <div class="ctabar-txt"><b id="barPrice">10,000원</b><span id="barNote">12월 말까지 · 1월 1일부터 정가 15,000원</span></div>
+    <div class="ctabar-txt"><b id="barPrice">10,000원</b><span id="barNote">신년 시즌 특가 · 정가 15,000원</span></div>
     <a class="ctabar-btn" id="barCta" href="#" target="_blank" rel="noopener">상세 리포트 보기 →</a>
   </div>
 </div>
 
 <script src="lunar.js?v=20261219c"></script>
-<script src="saju_core.js?v=20261223a"></script>
-<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20261223a"><\/scr'+'ipt>'); }</script>
+<script src="saju_core.js?v=20261231a"></script>
+<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20261231a"><\/scr'+'ipt>'); }</script>
 <script>
 /* ---------- 화면 ---------- */
 (function(){
@@ -667,7 +667,7 @@
     var barPrice = document.getElementById('barPrice');
     if (barPrice) barPrice.textContent = c.price;
     var barNote = document.getElementById('barNote');
-    if (barNote) barNote.textContent = '12월 말까지 · 1월 1일부터 정가 ' + c.listPrice;
+    if (barNote) barNote.textContent = '신년 시즌 특가 · 정가 ' + c.listPrice;
 
     syncCtaBar();
     if (typeof setTimeout === 'function') setTimeout(syncCtaBar, 260);
