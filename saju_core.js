@@ -256,11 +256,11 @@
       card: '올해 내게 성사되는 일과 조심할 달',
       previewTitle: '2027 정미년 · 내 사주의 총운',
       hook: '2027년, 내게 성사되는 일과 조심할 달',
-      product: '2027 정미년 내 일간 12달 체크리스트 · A4 16쪽 PDF',
-      price: '2,900원', pages: 16,
+      product: '2027 신년운세 맞춤 감정서 · A4 22쪽 PDF',
+      price: '10,000원', pages: 22,
       lockTitle: '{name}님의 큰 기운과 2027년 방향은 여기까지 짚었습니다',
       lockTitleAnon: '내 사주의 큰 기운과 2027년 방향은 여기까지 짚었습니다',
-      lockNext: '다만 같은 기운이라도 <b>어느 달에 기회가 열리고 어느 달을 건너뛰어야 하는지</b>는 매달 들어오는 월주의 십신에서 갈립니다. 「2027 정미년 내 일간 12달 체크리스트」(A4 16쪽 PDF · 2,900원)에 일간 열 가지의 1~12월 표를 담았습니다. 내 일간 쪽을 펼쳐 두고 달마다 체크해 보세요.',
+      lockNext: '다만 같은 기운이라도 <b>어느 달에 기회가 열리고 어느 달을 건너뛰어야 하는지</b>는 매달 들어오는 월주의 십신에서 갈립니다. 「2027 신년운세 맞춤 감정서」(A4 22쪽 PDF · 10,000원)는 원국·오행·대운·2027 세운과 열두 달 운세 캘린더를 한 사람 몫으로 풀어, 결제 후 1~2일 안에 A4 22쪽 PDF로 전달해 드립니다.',
       anchor: '2027 신년운세'
     },
     love: {
@@ -268,14 +268,14 @@
       card: '상대와의 궁합, 결혼·재회 시기',
       previewTitle: '두 사람의 궁합 · 연애운',
       hook: '이 사람과 나, 어디까지 갈 수 있을까',
-      product: '2027 정미년 내 일간 12달 체크리스트 · A4 16쪽 PDF',
-      price: '2,900원', pages: 16,
+      product: '연애·결혼 사주궁합 감정서 · A4 22쪽 PDF',
+      price: '19,000원', pages: 22,
       needsPartner: true,
       lockTitle: '두 분의 기본 합(合)과 부딪히는 결은 여기까지 보았습니다',
-      lockNext: '다만 <b>상대가 겉으로 말하지 않는 속마음과, 두 분이 같은 문제로 다투기 쉬운 달</b>은 두 사람의 사주 여덟 글자를 달 단위로 겹쳐 봐야 정확히 드러납니다. 「2027 정미년 내 일간 12달 체크리스트」(A4 16쪽 PDF · 2,900원)에는 일간 열 가지의 1~12월 표가 있어, 두 분의 일간 쪽을 나란히 펼쳐 두고 달마다 견줘 볼 수 있습니다.',
+      lockNext: '다만 <b>상대가 겉으로 말하지 않는 속마음과, 두 분이 같은 문제로 다투기 쉬운 달</b>은 두 사람의 사주 여덟 글자를 달 단위로 겹쳐 봐야 정확히 드러납니다. 「연애·결혼 사주궁합 감정서」(A4 22쪽 PDF · 19,000원)는 두 사람의 원국과 궁합 12항목, 갈등 패턴과 12개월 관계 캘린더를 풀어, 결제 후 1~2일 안에 A4 22쪽 PDF로 전달해 드립니다.',
       lockTitleAlone: '{name}님의 연애 성향과 인연의 문은 여기까지 짚었습니다',
       lockTitleAloneAnon: '내 연애 성향과 인연의 문은 여기까지 짚었습니다',
-      lockNextAlone: '다만 <b>어느 시기에 인연이 들어오고, 어떤 사람에게 마음이 오래 머무는지</b>는 상대의 사주 여덟 글자와 매달 들어오는 운을 함께 봐야 정확히 드러납니다. 「2027 정미년 내 일간 12달 체크리스트」(A4 16쪽 PDF · 2,900원)에서 내 일간의 1~12월 표를 먼저 펼쳐 보세요.',
+      lockNextAlone: '다만 <b>어느 시기에 인연이 들어오고, 어떤 사람에게 마음이 오래 머무는지</b>는 상대의 사주 여덟 글자와 매달 들어오는 운을 함께 봐야 정확히 드러납니다. 「연애·결혼 사주궁합 감정서」(A4 22쪽 PDF · 19,000원)는 두 사람의 원국과 12개월 관계 캘린더를 풀어, 결제 후 1~2일 안에 A4 22쪽 PDF로 전달해 드립니다. 상대방 생년월일시는 결제 화면에서 적어 주세요.',
       anchor: '두 사람 궁합'
     },
     child: {
@@ -283,11 +283,11 @@
       card: '아이와의 인연, 임신·출산 시기',
       previewTitle: '자녀운 · 임신·출산의 흐름',
       hook: '아이는 언제, 어떤 기질로 올까',
-      product: '2027 정미년 내 일간 12달 체크리스트 · A4 16쪽 PDF',
-      price: '2,900원', pages: 16,
+      product: '자녀운·임신운 맞춤 감정서 · A4 22쪽 PDF',
+      price: '19,000원', pages: 22,
       lockTitle: '{name}님 사주의 자녀 인연과 2027년 흐름은 여기까지 짚었습니다',
       lockTitleAnon: '내 사주의 자녀 인연과 2027년 흐름은 여기까지 짚었습니다',
-      lockNext: '다만 <b>임신·출산의 기운이 열리는 달과 조심해야 할 달</b>은 매달 들어오는 자녀·책임의 기운(식상·관성)이 월주와 겹치는 자리에서 갈립니다. 「2027 정미년 내 일간 12달 체크리스트」(A4 16쪽 PDF · 2,900원)에 일간 열 가지의 1~12월 표를 담았습니다.',
+      lockNext: '다만 <b>임신·출산의 기운이 열리는 달과 조심해야 할 달</b>은 매달 들어오는 자녀·책임의 기운(식상·관성)이 월주와 겹치는 자리에서 갈립니다. 「자녀운·임신운 맞춤 감정서」(A4 22쪽 PDF · 19,000원)는 자녀 인연의 두께와 임신·출산에 유리한 달 셋, 아이의 기질과 양육 포인트를 풀어, 결제 후 1~2일 안에 A4 22쪽 PDF로 전달해 드립니다.',
       anchor: '자녀운'
     },
     career: {
@@ -295,11 +295,11 @@
       card: '움직일 달, 사업의 문',
       previewTitle: '직장·이직·사업운',
       hook: '지금 옮겨도 될까, 버텨야 할까',
-      product: '2027 정미년 내 일간 12달 체크리스트 · A4 16쪽 PDF',
-      price: '2,900원', pages: 16,
+      product: '2027 이직·사업운 맞춤 감정서 · A4 22쪽 PDF',
+      price: '10,000원', pages: 22,
       lockTitle: '{name}님의 직장·사업 기운과 2027년 방향은 여기까지 짚었습니다',
       lockTitleAnon: '내 사주의 직장·사업 기운과 2027년 방향은 여기까지 짚었습니다',
-      lockNext: '다만 같은 관성이라도 <b>옮겨야 할 시기와 버텨야 할 달</b>은 매달 들어오는 직장·이동의 기운(관성·역마)이 월주와 겹치는 자리에서 갈립니다. 「2027 정미년 내 일간 12달 체크리스트」(A4 16쪽 PDF · 2,900원)에 일간 열 가지의 1~12월 표를 담았습니다.',
+      lockNext: '다만 같은 관성이라도 <b>옮겨야 할 시기와 버텨야 할 달</b>은 매달 들어오는 직장·이동의 기운(관성·역마)이 월주와 겹치는 자리에서 갈립니다. 「2027 이직·사업운 맞춤 감정서」(A4 22쪽 PDF · 10,000원)는 옮길 달과 버틸 달, 직업 적성과 12개월 직장운 캘린더를 풀어, 결제 후 1~2일 안에 A4 22쪽 PDF로 전달해 드립니다.',
       anchor: '이직·사업'
     },
     wealth: {
@@ -307,30 +307,107 @@
       card: '돈이 들어오는 달, 새는 달',
       previewTitle: '재물·금전의 흐름',
       hook: '올해 돈은 어디서 들어와 어디로 샐까',
-      product: '2027 정미년 내 일간 12달 체크리스트 · A4 16쪽 PDF',
-      price: '2,900원', pages: 16,
+      product: '2027 재물·투자운 맞춤 감정서 · A4 22쪽 PDF',
+      price: '10,000원', pages: 22,
       lockTitle: '{name}님의 돈의 그릇과 2027년 흐름은 여기까지 짚었습니다',
       lockTitleAnon: '내 사주의 돈의 그릇과 2027년 흐름은 여기까지 짚었습니다',
-      lockNext: '다만 <b>돈이 들어오는 달과 새는 달</b>은 매달 들어오는 돈의 기운(재성·식상)이 월주와 겹치는 자리에서 갈립니다. 「2027 정미년 내 일간 12달 체크리스트」(A4 16쪽 PDF · 2,900원)에 일간 열 가지의 1~12월 표를 담았습니다.',
+      lockNext: '다만 <b>돈이 들어오는 달과 새는 달</b>은 매달 들어오는 돈의 기운(재성·식상)이 월주와 겹치는 자리에서 갈립니다. 「2027 재물·투자운 맞춤 감정서」(A4 22쪽 PDF · 10,000원)는 돈의 그릇과 수입·지출 구조, 12개월 재물 캘린더를 풀어, 결제 후 1~2일 안에 A4 22쪽 PDF로 전달해 드립니다.',
       anchor: '재물운'
     }
   };
 
-  /* 판매 상품 — 「2027 정미년 내 일간 12달 체크리스트」(A4 16쪽 PDF · 2,900원).
-     고민 다섯 갈래가 모두 이 상품 하나, 같은 주소 하나로 연결된다. */
+  /* 판매 상품 —
+     · 고민 다섯 갈래마다 그 고민에 맞춘 A4 22쪽 「맞춤 감정서」로 1:1 연결한다. 주문 후 제작해 결제 후 1~2일 안에 전달.
+       newyear UwRnxn 10,000원 · career Z42FhC 10,000원 · wealth 9tWQRh 10,000원 · love peuZ39 19,000원 · child peuT39 19,000원
+     · 가볍게 볼 수 있는 상품은 A4 16쪽 「2027 정미년 내 일간 12달 체크리스트」(Jv4FkR · 2,900원 · 결제 즉시 다운로드) 하나. */
+  var REPORT_URL = {
+    newyear: 'https://www.groble.im/products/UwRnxn',
+    love: 'https://www.groble.im/products/peuZ39',
+    child: 'https://www.groble.im/products/peuT39',
+    career: 'https://www.groble.im/products/Z42FhC',
+    wealth: 'https://www.groble.im/products/9tWQRh'
+  };
+  var REPORT_CTA = {
+    newyear: '신년운세 맞춤 감정서 · 10,000원 →',
+    love: '연애·결혼 궁합 감정서 · 19,000원 →',
+    child: '자녀운·임신운 감정서 · 19,000원 →',
+    career: '이직·사업운 감정서 · 10,000원 →',
+    wealth: '재물·투자운 감정서 · 10,000원 →'
+  };
+  var REPORT_BAR = {
+    newyear: '신년운세 감정서 →',
+    love: '궁합 감정서 →',
+    child: '자녀운 감정서 →',
+    career: '이직·사업 감정서 →',
+    wealth: '재물·투자 감정서 →'
+  };
+  /* 잠금 카드 목차 — 고민별 A4 22쪽 맞춤 감정서의 실제 구성(상품 안내 기준) */
+  var REPORT_TOC = {
+    newyear: [
+      '표지·목차·한 장 요약 — 2027년을 세 문장으로 정리 (A4 22쪽)',
+      '사주 원국과 오행 밸런스 — 십신·지장간·12운성, 용신·희신·기신',
+      '일간 심층과 대운의 흐름 — 성격·강점·그림자, 지금 대운과 다음 변곡점',
+      '2027 세운 분석 — 정미년이 원국에 들어오는 자리, 세 가지 키워드, 상·하반기',
+      '12개월 운세 캘린더 — 절기 기준 열두 달, 신호등·별점, 달마다 할 일과 피할 일',
+      '좋은 달·조심할 달, 개운법 카드와 맞춤 질문, 실행 계획과 계산 근거'
+    ],
+    love: [
+      '표지에 두 사람의 이름 — 목차와 한 장 요약 (A4 22쪽)',
+      '두 사람 원국과 오행 밸런스 — 십신·지장간·12운성, 용신·희신·기신',
+      '궁합 12항목 정밀 진단 — 궁합 온도(100점 기준), 일간·일지·오행·십신 점수',
+      '관계의 갈등 패턴과 대화법 — 반복되는 갈등 지점, 관계를 살리는 말',
+      '12개월 관계 캘린더 — 절기 기준 열두 달, 신호등·별점, 달마다 할 일과 피할 일',
+      '결혼·재회 시기 — 마음이 열리는 달과 말이 어긋나는 달'
+    ],
+    child: [
+      '표지·목차·한 장 요약 — 2027년을 세 문장으로 정리 (A4 22쪽)',
+      '사주 원국과 오행 밸런스 — 십신·지장간·12운성, 용신·희신·기신',
+      '일간 심층과 대운의 흐름 — 성격·강점·그림자, 지금 대운과 다음 변곡점',
+      '자녀 인연과 임신·출산 시기 — 자녀 인연의 두께, 유리한 달 셋',
+      '아이의 기질과 양육 포인트 — 가족 관계에서 조심할 것, 임신 준비 3단계',
+      '12개월 자녀운 캘린더와 개운법 카드, 실행 계획'
+    ],
+    career: [
+      '표지·목차·한 장 요약 — 2027년을 세 문장으로 정리 (A4 22쪽)',
+      '사주 원국과 오행 밸런스 — 십신·지장간·12운성, 용신·희신·기신',
+      '일간 심층과 대운의 흐름 — 성격·강점·그림자, 지금 대운과 다음 변곡점',
+      '직업 적성과 일의 그릇 — 일간으로 보는 적성, 일의 그릇 네 가지 지표',
+      '사업과 조직의 변수 — 아이템, 상사·동료, 연봉 협상, 동업에서 조심할 지점',
+      '이직·창업 판단 심층과 12개월 직장운 캘린더 — 옮길 달과 버틸 달'
+    ],
+    wealth: [
+      '표지·목차·한 장 요약 — 2027년을 세 문장으로 정리 (A4 22쪽)',
+      '사주 원국과 오행 밸런스 — 십신·지장간·12운성, 용신·희신·기신',
+      '일간 심층과 돈의 그릇 — 정재·편재·식상의 구성, 버는 힘과 지키는 힘',
+      '대운과 2027 세운 분석 — 지금 대운, 다음 변곡점, 세 가지 키워드',
+      '수입·지출 심층 — 수입원 구조, 투자 성향, 2027년 수입 3층 구조',
+      '12개월 재물 캘린더 — 좋은 달·조심할 달, 개운법 카드, 실행 계획'
+    ]
+  };
+  /* 가벼운 체크리스트 — A4 16쪽 PDF · 2,900원 · 결제 즉시 다운로드 */
   var GROBLE_URL = 'https://www.groble.im/products/Jv4FkR';
   var GROBLE_CTA = '2027 12달 체크리스트 · 2,900원 →';
-  function grobleUrl(concern) { return GROBLE_URL; }
-  function grobleCtaUrl(concern, place) { return GROBLE_URL; }
+  var SUB_LEAD = '가볍게 보고 싶다면?';
+  function reportFor(concern) {
+    var k = metaFor(concern).key;
+    return { url: REPORT_URL[k], cta: REPORT_CTA[k], bar: REPORT_BAR[k], price: CONCERNS[k].price, pages: CONCERNS[k].pages };
+  }
+  function grobleUrl(concern) { return reportFor(concern).url; }
+  function grobleCtaUrl(concern, place) { return reportFor(concern).url; }
 
-  /** 가격·분량 앵커 — 실제 상품 사실(16쪽 PDF · 2,900원)만 적는다. 정가·할인가 같은 앵커는 쓰지 않는다. */
+  /** 가격·분량 앵커 — 실제 상품 사실(A4 22쪽 맞춤 PDF · 가격)만 적는다. 정가·할인가 같은 앵커는 쓰지 않는다. */
   function priceAnchor(concern) {
-    return 'A4 16쪽 PDF · 2,900원';
+    return 'A4 22쪽 맞춤 PDF · ' + metaFor(concern).price;
   }
 
-  /** 상품 안내 문구 */
+  /** 주문 안내 문구 — 22쪽 맞춤 감정서는 결제 즉시가 아니라 결제 후 1~2일 안에 전달한다 */
   function reportNote(concern) {
-    return '「2027 정미년 내 일간 12달 체크리스트」 <span class="nw">(A4 16쪽 PDF · 2,900원)</span>를 만나 보실 수 있습니다';
+    return '결제 후 1~2일 안에 A4 22쪽 맞춤 PDF로 전달해 드려요';
+  }
+
+  /** 맞춤 감정서 버튼 바로 아래에 붙는 2,900원 체크리스트 작은 글씨 링크 */
+  function lightOfferHtml(place) {
+    return SUB_LEAD + ' <a href="' + esc(GROBLE_URL) + '" target="_blank" rel="noopener noreferrer" data-cta="' + esc(place || 'light') + '">' + GROBLE_CTA + '</a>';
   }
 
   /* -------------------------------------------------------------- 만세력 계산 */
@@ -890,27 +967,19 @@
     }).length;
   }
 
-  /** 체크리스트 목차 — 상품 16쪽 구성 그대로에 방문자 일간의 쪽수를 얹는다 */
-  var DAY_PAGE = { '甲': 5, '乙': 6, '丙': 7, '丁': 8, '戊': 9, '己': 10, '庚': 11, '辛': 12, '壬': 13, '癸': 14 };
+  /** 잠금 카드 목차 — 고민별 A4 22쪽 맞춤 감정서의 실제 구성 */
   function lockListFor(r, concern, partner) {
-    var page = (r && r.dayGan) ? DAY_PAGE[r.dayGan] : 0;
-    var gan = (r && r.dayGanInfo && r.dayGanInfo.name) ? r.dayGanInfo.name : '내 일간';
-    return [
-      '2027 정미년 24절기 달력 — 달이 바뀌는 절기 시각과 월주 (3쪽)',
-      '10일간 한눈에 보기 — 2027년 한 줄·밀어붙일 1가지·조심할 1가지 (4쪽)',
-      (page ? '<b>' + gan + ' ' + page + '쪽</b>' : '<b>내 일간 1쪽</b>') + ' — 2027년 한 줄 요약과 1~12월 표',
-      '열두 달 표 — 달마다 절기 구간·월주·겉과 속의 십신·이 달의 결·이달의 체크',
-      '나의 2027년 한 해 메모장 — 열두 달에 직접 적는 칸 (15쪽)'
-    ];
+    return REPORT_TOC[metaFor(concern).key];
   }
 
   /** 무료 풀이의 hookline 바로 아래에 붙는 인라인 CTA (가격·쪽수 표기) */
   function inlineCtaHtml(r, concern, partner) {
     var c = metaFor(concern);
+    var p = reportFor(c.key);
     return '<div class="cta-inline">'
-      + '<a class="btn btn-gold" href="' + esc(GROBLE_URL) + '" target="_blank" rel="noopener noreferrer" data-cta="inline">'
-      + '2027 12달 체크리스트 <span class="nw">· 2,900원 →</span></a>'
-      + '<p class="cta-inline-note">' + priceAnchor(c.key) + ' · 1회 결제, 자동결제 없음</p>'
+      + '<a class="btn btn-gold" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" data-cta="inline">' + p.cta + '</a>'
+      + '<p class="cta-inline-note">' + priceAnchor(c.key) + ' · 1회 결제, 자동결제 없음<br>결제 후 1~2일 안에 A4 22쪽 맞춤 PDF로 전달</p>'
+      + '<p class="cta-sub">' + lightOfferHtml('inline-light') + '</p>'
       + '</div>';
   }
 
@@ -939,6 +1008,7 @@
     GAN: GAN, ZHI: ZHI, GAN_EL: GAN_EL, ZHI_EL: ZHI_EL, GAN_KOR: GAN_KOR, ZHI_KOR: ZHI_KOR,
     ZHI_ANIMAL: ZHI_ANIMAL, EL_COLOR: EL_COLOR, EL_KOR: EL_KOR, HIDE_GAN: HIDE_GAN,
     SAJU_TEXT: SAJU_TEXT, CONCERNS: CONCERNS, GROBLE_URL: GROBLE_URL, GROBLE_CTA: GROBLE_CTA, grobleUrl: grobleUrl,
+    REPORT_URL: REPORT_URL, REPORT_CTA: REPORT_CTA, REPORT_BAR: REPORT_BAR, REPORT_TOC: REPORT_TOC, reportFor: reportFor, lightOfferHtml: lightOfferHtml, SUB_LEAD: SUB_LEAD,
     SIP_ORDER: SIP_ORDER, SIP_GROUP: SIP_GROUP, SIP_HANJA: SIP_HANJA,
     zhiRelations: zhiRelations, relationsWith2027: relationsWith2027, relationScore: relationScore,
     relationLabel: relationLabel, relationTone: relationTone,

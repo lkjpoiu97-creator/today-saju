@@ -187,6 +187,15 @@
   .cta-inline .nw{white-space:nowrap}
   .cta-inline-note{font-size:12px;color:var(--gold-ink);text-align:center;margin:8px 0 0;line-height:1.55}
 
+  /* 맞춤 감정서 버튼 바로 아래, 2,900원 체크리스트로 가는 작은 글씨 링크 */
+  .cta-sub{font-size:12.5px;color:var(--ink3);text-align:center;margin:10px 0 0;line-height:1.6}
+  .cta-sub a{color:var(--gold-ink);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+  .lock .cta-sub{margin:9px 0 0}
+  .lock #cta{font-size:16px;padding:15px 12px;line-height:1.42;letter-spacing:-.02em}
+  .calbox{margin:16px 0 2px;padding-top:13px;border-top:1px dashed var(--line)}
+  .calbox .calcap{color:var(--ink3);font-weight:700;font-size:11.5px}
+  .calbox .calnote{margin-bottom:0}
+
   /* 체크리스트 미리보기 */
   .calcap{font-size:12px;color:var(--gold-ink);font-weight:800;margin:0 0 8px;letter-spacing:.02em}
   .calprev{position:relative;margin:0 0 6px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fffdf9}
@@ -376,23 +385,27 @@
     <div class="lock" id="lock">
       <p class="prod" id="lockProd"></p>
       <h3 id="lockTitle">큰 방향은 여기까지 짚었습니다</h3>
-      <p id="lockNext">같은 여덟 글자라도 <b>어느 달에 문이 열리는지</b>가 결과를 가릅니다. 그 열두 달을 일간별 표로 담은 체크리스트가 있습니다.</p>
-
-      <p class="calcap">체크리스트 본문 예시 · 갑(甲)목 5쪽 12달 표</p>
-      <div class="calprev" id="calPrev">
-        <img src="sample_checklist_2027.png" alt="2027 정미년 내 일간 12달 체크리스트 — 갑(甲)목 5쪽 12달 표" width="910" height="1287" loading="lazy" decoding="async">
-        <img class="cal-blur" src="sample_checklist_2027.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
-        <div class="cal-veil"><div class="cal-lock">🔒 3월~12월 열 달의 이 달의 결·이달의 체크는 체크리스트에서 확인하세요</div></div>
-        <div class="cal-jan" aria-hidden="true"></div>
-      </div>
-      <p class="calnote">갑(甲)목 5쪽의 1~2월 행은 본문 그대로입니다. 3~12월 행은 잠금 처리했습니다.</p>
+      <p id="lockNext">같은 여덟 글자라도 <b>어느 달에 문이 열리는지</b>가 결과를 가릅니다. 그 고민에 맞춰 열두 달의 흐름을 A4 22쪽으로 풀어 드리는 맞춤 감정서가 있습니다.</p>
 
       <ul id="lockList"></ul>
-      <div class="price"><span id="lockPriceLabel">체크리스트 · A4 16쪽 PDF</span><b id="lockPrice"></b></div>
+      <div class="price"><span id="lockPriceLabel">맞춤 감정서 · A4 22쪽 PDF</span><b id="lockPrice"></b></div>
       <p class="anchor" id="lockAnchor"></p>
-      <a class="btn btn-gold" id="cta" href="https://www.groble.im/products/Jv4FkR" target="_blank" rel="noopener noreferrer">2027 12달 체크리스트 · 2,900원 →</a>
-      <p class="hint" id="lockNote" style="margin-top:10px;color:var(--gold-ink)"></p>
-      <p class="hint" style="margin-top:6px">안전하게 결제됩니다 · 1회 결제, 자동결제 없음 · 결제 즉시 PDF 다운로드</p>
+      <a class="btn btn-gold" id="cta" href="https://www.groble.im/products/UwRnxn" target="_blank" rel="noopener noreferrer">신년운세 맞춤 감정서 · 10,000원 →</a>
+      <p class="hint" id="lockNote" style="margin-top:10px;color:var(--gold-ink)">결제 후 1~2일 안에 A4 22쪽 맞춤 PDF로 전달해 드려요</p>
+      <p class="cta-sub" id="lockSub">가볍게 보고 싶다면? <a href="https://www.groble.im/products/Jv4FkR" target="_blank" rel="noopener noreferrer" data-cta="lock-light">2027 12달 체크리스트 · 2,900원 →</a></p>
+      <p class="hint" id="lockSafe" style="margin-top:6px">안전하게 결제됩니다 · 1회 결제, 자동결제 없음</p>
+
+      <div class="calbox" id="calBox">
+        <p class="calcap">가볍게 볼 수 있는 체크리스트 본문 예시 · 갑(甲)목 5쪽 12달 표</p>
+        <div class="calprev" id="calPrev">
+          <img src="sample_checklist_2027.png" alt="2027 정미년 내 일간 12달 체크리스트 — 갑(甲)목 5쪽 12달 표" width="910" height="1287" loading="lazy" decoding="async">
+          <img class="cal-blur" src="sample_checklist_2027.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <div class="cal-veil"><div class="cal-lock">🔒 3월~12월 열 달의 이 달의 결·이달의 체크는 체크리스트에서 확인하세요</div></div>
+          <div class="cal-jan" aria-hidden="true"></div>
+        </div>
+        <p class="calnote">갑(甲)목 5쪽의 1~2월 행은 본문 그대로이고 3~12월 행은 잠금 처리했습니다. A4 16쪽 PDF · 2,900원 · 결제 즉시 다운로드.</p>
+      </div>
+
       <button class="share" id="share">친구에게 보내기</button>
     </div>
 
@@ -428,14 +441,14 @@
 <!-- 모바일 전용 하단 고정 CTA 바 -->
 <div class="ctabar" id="mobileCta" aria-hidden="true">
   <div class="ctabar-in">
-    <div class="ctabar-txt"><b id="barPrice">2,900원</b><span id="barNote">A4 16쪽 PDF</span></div>
-    <a class="ctabar-btn" id="barCta" href="https://www.groble.im/products/Jv4FkR" target="_blank" rel="noopener noreferrer">체크리스트 보기 →</a>
+    <div class="ctabar-txt"><b id="barPrice">10,000원</b><span id="barNote">22쪽 맞춤 PDF · 1~2일 전달</span></div>
+    <a class="ctabar-btn" id="barCta" href="https://www.groble.im/products/UwRnxn" target="_blank" rel="noopener noreferrer">신년운세 감정서 →</a>
   </div>
 </div>
 
 <script src="lunar.js?v=20261219c"></script>
-<script src="saju_core.js?v=20270101c"></script>
-<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20270101c"><\/scr'+'ipt>'); }</script>
+<script src="saju_core.js?v=20270101d"></script>
+<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20270101d"><\/scr'+'ipt>'); }</script>
 <script>
 /* ---------- 화면 ---------- */
 (function(){
@@ -650,25 +663,28 @@
     document.getElementById('concernResult').innerHTML = pv.html;
     document.getElementById('ztable').innerHTML = S.allZodiacTable(r.yearZhi);
 
+    var rp = S.reportFor(c.key);
     document.getElementById('lockProd').textContent = c.product;
     document.getElementById('lockTitle').textContent = pv.lock.title;
     document.getElementById('lockNext').innerHTML = pv.lock.next;
     document.getElementById('lockList').innerHTML = S.lockListFor(r, state.concern, partner).map(function(x){ return '<li>' + x + '</li>'; }).join('');
-    document.getElementById('lockPriceLabel').textContent = '체크리스트 · A4 ' + c.pages + '쪽 PDF';
+    document.getElementById('lockPriceLabel').textContent = '맞춤 감정서 · A4 ' + c.pages + '쪽 PDF';
     document.getElementById('lockPrice').textContent = c.price;
     document.getElementById('lockAnchor').textContent = S.priceAnchor(c.key);
-    document.getElementById('lockNote').innerHTML = S.reportNote(c.key);
+    document.getElementById('lockNote').textContent = S.reportNote(c.key);
     var cta = document.getElementById('cta');
-    cta.href = S.grobleCtaUrl(c.key, 'lock');
-    cta.textContent = S.GROBLE_CTA;
+    cta.href = rp.url;
+    cta.textContent = rp.cta;
+    var lockSub = document.getElementById('lockSub');
+    if (lockSub) lockSub.innerHTML = S.lightOfferHtml('lock-light');
 
-    /* 모바일 하단 바 문구도 같은 상품·가격으로 맞춘다 */
+    /* 모바일 하단 바 문구도 같은 상품·가격으로 맞춘다 (22쪽 맞춤 PDF + 가격) */
     var barCta = document.getElementById('barCta');
-    if (barCta) barCta.href = S.grobleCtaUrl(c.key, 'bar');
+    if (barCta) { barCta.href = rp.url; barCta.textContent = rp.bar; }
     var barPrice = document.getElementById('barPrice');
     if (barPrice) barPrice.textContent = c.price;
     var barNote = document.getElementById('barNote');
-    if (barNote) barNote.textContent = 'A4 ' + c.pages + '쪽 PDF';
+    if (barNote) barNote.textContent = '22쪽 맞춤 PDF · 1~2일 전달';
 
     syncCtaBar();
     if (typeof setTimeout === 'function') setTimeout(syncCtaBar, 260);
