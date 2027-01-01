@@ -375,7 +375,7 @@
     <div class="lock" id="lock">
       <p class="prod" id="lockProd"></p>
       <h3 id="lockTitle">큰 방향은 여기까지 짚었습니다</h3>
-      <p id="lockNext">같은 여덟 글자라도 <b>어느 달에 문이 열리는지</b>가 결과를 가릅니다. 그 열두 달을 일간별 표로 담은 체크리스트가 그로블에 있습니다.</p>
+      <p id="lockNext">같은 여덟 글자라도 <b>어느 달에 문이 열리는지</b>가 결과를 가릅니다. 그 열두 달을 일간별 표로 담은 체크리스트가 있습니다.</p>
 
       <p class="calcap">체크리스트 본문 예시 · 갑(甲)목 5쪽 12달 표</p>
       <div class="calprev" id="calPrev">
@@ -389,9 +389,9 @@
       <ul id="lockList"></ul>
       <div class="price"><span id="lockPriceLabel">체크리스트 · A4 16쪽 PDF</span><b id="lockPrice"></b></div>
       <p class="anchor" id="lockAnchor"></p>
-      <a class="btn btn-gold" id="cta" href="https://www.groble.im/products/Jv4FkR" target="_blank" rel="noopener noreferrer">2027 내 일간 12달 체크리스트 보기 (₩2,900 · 그로블)</a>
+      <a class="btn btn-gold" id="cta" href="https://www.groble.im/products/Jv4FkR" target="_blank" rel="noopener noreferrer">2027 12달 체크리스트 · 2,900원 →</a>
       <p class="hint" id="lockNote" style="margin-top:10px;color:var(--gold-ink)"></p>
-      <p class="hint" style="margin-top:6px">그로블에서 안전하게 결제됩니다 · 1회 결제, 자동결제 없음 · 결제 즉시 PDF 다운로드</p>
+      <p class="hint" style="margin-top:6px">안전하게 결제됩니다 · 1회 결제, 자동결제 없음 · 결제 즉시 PDF 다운로드</p>
       <button class="share" id="share">친구에게 보내기</button>
     </div>
 
@@ -427,14 +427,14 @@
 <!-- 모바일 전용 하단 고정 CTA 바 -->
 <div class="ctabar" id="mobileCta" aria-hidden="true">
   <div class="ctabar-in">
-    <div class="ctabar-txt"><b id="barPrice">2,900원</b><span id="barNote">A4 16쪽 PDF · 그로블</span></div>
+    <div class="ctabar-txt"><b id="barPrice">2,900원</b><span id="barNote">A4 16쪽 PDF</span></div>
     <a class="ctabar-btn" id="barCta" href="https://www.groble.im/products/Jv4FkR" target="_blank" rel="noopener noreferrer">체크리스트 보기 →</a>
   </div>
 </div>
 
 <script src="lunar.js?v=20261219c"></script>
-<script src="saju_core.js?v=20270101a"></script>
-<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20270101a"><\/scr'+'ipt>'); }</script>
+<script src="saju_core.js?v=20270101b"></script>
+<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20270101b"><\/scr'+'ipt>'); }</script>
 <script>
 /* ---------- 화면 ---------- */
 (function(){
@@ -667,7 +667,7 @@
     var barPrice = document.getElementById('barPrice');
     if (barPrice) barPrice.textContent = c.price;
     var barNote = document.getElementById('barNote');
-    if (barNote) barNote.textContent = 'A4 ' + c.pages + '쪽 PDF · 그로블';
+    if (barNote) barNote.textContent = 'A4 ' + c.pages + '쪽 PDF';
 
     syncCtaBar();
     if (typeof setTimeout === 'function') setTimeout(syncCtaBar, 260);
