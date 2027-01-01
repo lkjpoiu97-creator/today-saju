@@ -66,6 +66,7 @@
   .btn-main{background:linear-gradient(135deg,#7a3448,#5e2636);color:#fff9f0}
   .btn-gold{background:linear-gradient(135deg,#c69c6d,#9a6f2e);color:#fffdf7}
   .hint{font-size:13px;color:var(--ink3);margin:10px 0 0;text-align:center;line-height:1.6}
+  .hint .nw{white-space:nowrap}
   .err{color:var(--warn);font-size:13.5px;margin-top:8px;min-height:18px}
 
   /* 상대방 정보 */
@@ -433,8 +434,8 @@
 </div>
 
 <script src="lunar.js?v=20261219c"></script>
-<script src="saju_core.js?v=20270101b"></script>
-<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20270101b"><\/scr'+'ipt>'); }</script>
+<script src="saju_core.js?v=20270101c"></script>
+<script>if (typeof SAJU === 'undefined' || typeof Solar === 'undefined') { document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.4/lunar.js"><\/scr'+'ipt><scr'+'ipt src="saju_core.js?v=20270101c"><\/scr'+'ipt>'); }</script>
 <script>
 /* ---------- 화면 ---------- */
 (function(){
@@ -656,7 +657,7 @@
     document.getElementById('lockPriceLabel').textContent = '체크리스트 · A4 ' + c.pages + '쪽 PDF';
     document.getElementById('lockPrice').textContent = c.price;
     document.getElementById('lockAnchor').textContent = S.priceAnchor(c.key);
-    document.getElementById('lockNote').textContent = S.reportNote(c.key);
+    document.getElementById('lockNote').innerHTML = S.reportNote(c.key);
     var cta = document.getElementById('cta');
     cta.href = S.grobleCtaUrl(c.key, 'lock');
     cta.textContent = S.GROBLE_CTA;
